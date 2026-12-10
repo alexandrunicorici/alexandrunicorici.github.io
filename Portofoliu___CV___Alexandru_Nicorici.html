@@ -1,0 +1,2074 @@
+<!DOCTYPE html>
+<html lang="ro" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alexandru Nicorici | Performance Marketing, Paid Media &amp; Analytics</title>
+  <meta name="description" content="Portofoliu &amp; CV Alexandru Nicorici: Performance Marketing, Paid Media (Google Ads, Meta, TikTok, eMAG Ads), GTM Server-Side, GA4, Consent Mode v2 și Quality Assurance.">
+  
+  <!-- Google Fonts: Inter (Neo-Grotesque Swiss) & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Inter', 'Helvetica Neue', 'Arial', 'sans-serif'],
+            sans: ['Inter', 'Helvetica Neue', 'Arial', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            swissPaper: '#F6F5F0',
+            swissCard: '#FFFFFF',
+            swissMutedBg: '#ECEAE2',
+            swissInk: '#111111',
+            swissMuted: '#525252',
+            swissSubtle: '#737373',
+            swissRule: '#D4D2C8',
+            swissRuleDark: '#111111',
+            swissRed: '#D9232E',
+            swissRedHover: '#B81923',
+            swissGreen: '#047857',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #F6F5F0;
+      color: #111111;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    /* Swiss Architectural Grid Background (Subtle) */
+    .bg-swiss-grid {
+      background-color: #F6F5F0;
+      background-image:
+        linear-gradient(to right, rgba(17, 17, 17, 0.035) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(17, 17, 17, 0.035) 1px, transparent 1px);
+      background-size: 64px 64px;
+    }
+
+    /* Swiss Report Card: Crisp 1px Structural Border, Sharp/Minimal Corner, Zero Blur */
+    .swiss-panel {
+      background-color: #FFFFFF;
+      border: 1px solid #D4D2C8;
+      transition: border-color 0.18s ease, background-color 0.18s ease;
+    }
+
+    .swiss-panel-interactive:hover {
+      border-color: #111111;
+    }
+
+    /* Swiss Section Rule with Red Accent Block */
+    .swiss-section-rule {
+      border-top: 2px solid #111111;
+      position: relative;
+    }
+    .swiss-section-rule::before {
+      content: '';
+      position: absolute;
+      top: -2px;
+      left: 0;
+      width: 48px;
+      height: 4px;
+      background-color: #D9232E;
+    }
+
+    /* Tabular Figures for Financial / Report Precision */
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F6F5F0;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #A3A3A3;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #111111;
+    }
+
+    /* Print / ATS Single-Column Linear Export Styles */
+    @media print {
+      body, .bg-swiss-grid {
+        background: #FFFFFF !important;
+        background-image: none !important;
+        color: #111111 !important;
+        font-size: 10.5pt !important;
+        line-height: 1.42 !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .print-only {
+        display: block !important;
+      }
+      #foundation-roles {
+        display: block !important;
+      }
+      .print-linear-grid {
+        display: block !important;
+      }
+      .print-linear-grid > * {
+        width: 100% !important;
+        margin-bottom: 12px !important;
+      }
+      .swiss-panel, .print-reset-card {
+        background: #FFFFFF !important;
+        border: 1px solid #CCCCCC !important;
+        color: #111111 !important;
+        box-shadow: none !important;
+        break-inside: avoid;
+        margin-bottom: 12px !important;
+        padding: 12px !important;
+      }
+      .swiss-section-rule {
+        border-top: 1.5px solid #111111 !important;
+      }
+      .swiss-section-rule::before {
+        display: none !important;
+      }
+      main {
+        padding-top: 0 !important;
+        padding-bottom: 0 !important;
+        max-width: 100% !important;
+      }
+      a {
+        color: #111111 !important;
+        text-decoration: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-swiss-grid min-h-screen selection:bg-swissRed selection:text-white">
+
+  <!-- Swiss Top Header Bar (Editorial Masthead) -->
+  <header class="sticky top-0 z-40 bg-swissPaper/95 backdrop-blur-sm border-b-2 border-swissInk no-print">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-14 flex items-center justify-between gap-2">
+      <!-- Masthead Identity -->
+      <a href="#top" class="flex items-center gap-3 group shrink-0">
+        <div class="w-8 h-8 bg-swissInk text-white flex items-center justify-center font-mono text-xs font-bold tracking-tighter group-hover:bg-swissRed transition-colors">
+          AN
+        </div>
+        <div class="hidden sm:flex items-baseline gap-2.5">
+          <span class="text-sm font-extrabold tracking-tight uppercase text-swissInk">Alexandru Nicorici</span>
+          <span class="text-[11px] font-mono text-swissMuted">/ PERFORMANCE &amp; ANALYTICS DOSSIER</span>
+        </div>
+      </a>
+
+      <!-- Swiss Index Navigation -->
+      <nav class="hidden lg:flex items-center divide-x divide-swissRule border-x border-swissRule text-[11px] font-mono uppercase tracking-wider text-swissMuted">
+        <a href="#trajectories" class="px-3.5 py-2 hover:bg-swissInk hover:text-white transition-colors" data-i18n="nav_trajectories">01. Rapoarte</a>
+        <a href="#evolution" class="px-3.5 py-2 hover:bg-swissInk hover:text-white transition-colors" data-i18n="nav_synergy">02. Arhitectură</a>
+        <a href="#achievements" class="px-3.5 py-2 hover:bg-swissInk hover:text-white transition-colors" data-i18n="nav_achievements">03. Scenarii Tehnice</a>
+        <a href="#experience" class="px-3.5 py-2 hover:bg-swissInk hover:text-white transition-colors" data-i18n="nav_experience">04. CV &amp; Diplome</a>
+        <a href="#stack" class="px-3.5 py-2 hover:bg-swissInk hover:text-white transition-colors" data-i18n="nav_stack">05. Stack</a>
+      </nav>
+
+      <!-- Controls: Language Switcher + PDF Export -->
+      <div class="flex items-center gap-2 shrink-0">
+        <div class="flex items-center border border-swissInk bg-white font-mono text-xs" role="group" aria-label="Language Switcher">
+          <button id="btn-lang-ro" onclick="setLanguage('ro')" class="px-2.5 py-1 bg-swissInk text-white font-bold transition-colors cursor-pointer">
+            RO
+          </button>
+          <button id="btn-lang-en" onclick="setLanguage('en')" class="px-2.5 py-1 text-swissInk hover:bg-swissMutedBg font-medium transition-colors cursor-pointer">
+            EN
+          </button>
+        </div>
+
+        <button onclick="window.print()" class="inline-flex items-center gap-1.5 px-3 py-1.5 bg-swissRed hover:bg-swissRedHover text-white text-xs font-mono font-semibold uppercase tracking-wider transition-colors cursor-pointer" title="Descarcă CV / Portofoliu PDF (ATS-Ready)">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/>
+          </svg>
+          <span data-i18n="btn_export">Export CV / PDF</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-28 sm:py-12 space-y-20">
+
+    <!-- SWISS EDITORIAL HERO & DOSSIER HEADER -->
+    <section class="space-y-6">
+      <!-- Top Metadata Bar -->
+      <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-swissRule text-[11px] font-mono uppercase tracking-widest text-swissMuted">
+        <div class="flex items-center gap-2">
+          <span class="inline-block w-2 h-2 bg-swissRed"></span>
+          <span data-i18n="hero_status">CLUJ-NAPOCA, ROMÂNIA • ENTERPRISE PPC &amp; SERVER-SIDE ANALYTICS</span>
+        </div>
+        <div class="hidden sm:block text-swissInk font-semibold">DOC. REF: AN-PERF-2026</div>
+      </div>
+
+      <!-- Asymmetric Swiss 12-Column Hero Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+        <!-- Left 8 Columns: Typography & Executive Thesis -->
+        <div class="lg:col-span-8 flex flex-col justify-between space-y-6">
+          <div class="space-y-4">
+            <h1 class="font-display text-4xl sm:text-6xl lg:text-[4.25rem] font-black tracking-tighter leading-[0.96] text-swissInk uppercase">
+              Alexandru<br>Nicorici
+            </h1>
+
+            <p class="text-sm sm:text-base font-mono font-semibold text-swissRed uppercase tracking-tight pt-1" data-i18n="hero_role">
+              Performance Marketing &amp; Paid Media Specialist | Google Ads, Meta, TikTok, eMAG Ads &amp; GTM/GA4 Architecture
+            </p>
+
+            <p class="text-sm sm:text-[15px] text-swissMuted leading-relaxed max-w-2xl border-l-2 border-swissInk pl-4" data-i18n="hero_summary">
+              Gestionez și optimizez bugete de achiziție plătită pentru branduri enterprise și e-commerce, combinând rigoarea QA și sincronizarea stocurilor cu un tracking curat în GTM și GA4. De la medii corporate (Farmec S.A., Banca Transilvania, Yardi) la proiecte D2C și B2B, elimin evenimentele duplicate și optimizez campaniile pe conversii reale (după retururi și anulări).
+            </p>
+          </div>
+        </div>
+
+        <!-- Right 4 Columns: Swiss Dossier Contact Table -->
+        <div class="lg:col-span-4 swiss-panel border-swissInk p-5 flex flex-col justify-between gap-4 print-reset-card">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between pb-2 border-b-2 border-swissInk">
+              <span class="text-[11px] font-mono font-bold uppercase tracking-widest text-swissInk" data-i18n="contact_title">
+                CONTACT DIRECT &amp; PROFIL
+              </span>
+              <span class="text-[10px] font-mono px-1.5 py-0.5 bg-swissInk text-white">00</span>
+            </div>
+            <div class="divide-y divide-swissRule text-xs font-mono">
+              <div class="py-2 flex items-center justify-between gap-2">
+                <span class="text-swissMuted uppercase">Loc:</span>
+                <span class="font-semibold text-swissInk">Cluj-Napoca, RO</span>
+              </div>
+              <div class="py-2 flex items-center justify-between gap-2">
+                <span class="text-swissMuted uppercase">Email:</span>
+                <a href="mailto:alexandrunicorici@gmail.com" class="font-semibold text-swissInk hover:text-swissRed underline underline-offset-2 truncate">alexandrunicorici@gmail.com</a>
+              </div>
+              <div class="py-2 flex items-center justify-between gap-2">
+                <span class="text-swissMuted uppercase">LinkedIn:</span>
+                <a href="https://www.linkedin.com/in/alexandru-nicorici-91519a16b" target="_blank" rel="noopener noreferrer" class="font-semibold text-swissInk hover:text-swissRed underline underline-offset-2 truncate">in/alexandru-nicorici ↗</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="no-print">
+            <button onclick="copyContactEmail()" id="btn-copy-email" class="w-full py-2.5 px-4 bg-swissInk hover:bg-swissRed text-white font-mono text-xs font-semibold uppercase tracking-wider transition-colors cursor-pointer flex items-center justify-center gap-2">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/>
+              </svg>
+              <span data-i18n="btn_copy_email">Copiază Adresa Email</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Swiss Corporate Logos Directory Strip (Clickable to Official Homepages) -->
+      <div class="swiss-panel p-4 flex flex-col lg:flex-row lg:items-center justify-between gap-3 no-print">
+        <div class="flex items-center gap-2 shrink-0">
+          <span class="w-2 h-2 bg-swissInk"></span>
+          <span class="text-[11px] font-mono font-bold text-swissInk uppercase tracking-widest" data-i18n="brand_strip_label">COMPANII &amp; EXPERIENȚĂ:</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <!-- Farmec S.A. -->
+          <a href="https://www.farmec.ro" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3 py-1.5 bg-swissPaper border border-swissRule hover:border-swissInk hover:bg-white transition-colors group" title="Vizitează farmec.ro">
+            <img src="https://www.google.com/s2/favicons?domain=farmec.ro&sz=128" alt="Farmec S.A. Logo" class="w-4 h-4 object-contain" onerror="this.style.display='none'">
+            <span class="text-xs font-mono font-bold text-swissInk group-hover:text-swissRed tracking-wider">FARMEC S.A.</span>
+          </a>
+
+          <!-- Banca Transilvania -->
+          <a href="https://www.bancatransilvania.ro" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3 py-1.5 bg-swissPaper border border-swissRule hover:border-swissInk hover:bg-white transition-colors group" title="Vizitează bancatransilvania.ro">
+            <img src="https://www.google.com/s2/favicons?domain=bancatransilvania.ro&sz=128" alt="Banca Transilvania Logo" class="w-4 h-4 object-contain" onerror="this.style.display='none'">
+            <span class="text-xs font-mono font-semibold text-swissInk group-hover:text-swissRed tracking-wide">BANCA TRANSILVANIA</span>
+          </a>
+
+          <!-- Yardi -->
+          <a href="https://www.yardi.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3 py-1.5 bg-swissPaper border border-swissRule hover:border-swissInk hover:bg-white transition-colors group" title="Vizitează yardi.com">
+            <img src="https://www.google.com/s2/favicons?domain=yardi.com&sz=128" alt="Yardi Logo" class="w-4 h-4 object-contain" onerror="this.style.display='none'">
+            <span class="text-xs font-mono font-semibold text-swissInk group-hover:text-swissRed tracking-wider">YARDI</span>
+          </a>
+
+          <!-- Bosch -->
+          <a href="https://www.bosch.com.ro" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3 py-1.5 bg-swissPaper border border-swissRule hover:border-swissInk hover:bg-white transition-colors group" title="Vizitează bosch.com.ro">
+            <img src="https://cdn.simpleicons.org/bosch/E20015" alt="Bosch Logo" class="w-4 h-4 object-contain" onerror="this.src='https://www.google.com/s2/favicons?domain=bosch.com&sz=128'">
+            <span class="text-xs font-mono font-semibold text-swissInk group-hover:text-swissRed tracking-wider">BOSCH</span>
+          </a>
+
+          <!-- PTW România -->
+          <a href="https://www.ptw.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3 py-1.5 bg-swissPaper border border-swissRule hover:border-swissInk hover:bg-white transition-colors group" title="Vizitează ptw.com">
+            <svg viewBox="0 0 112 36" class="h-3.5 w-auto" aria-label="PTW România Logo">
+              <text x="2" y="29" fill="#464646" font-family="Inter, Arial Black, Impact, sans-serif" font-weight="900" font-size="31" letter-spacing="1.5">PTW</text>
+              <text x="95" y="13" fill="#464646" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="11">®</text>
+            </svg>
+            <span class="text-xs font-mono font-semibold text-swissInk group-hover:text-swissRed tracking-wider">PTW ROMÂNIA</span>
+          </a>
+
+          <!-- Amber -->
+          <a href="https://amberstudio.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3 py-1.5 bg-swissPaper border border-swissRule hover:border-swissInk hover:bg-white transition-colors group" title="Vizitează amberstudio.com">
+            <img src="https://www.google.com/s2/favicons?domain=amberstudio.com&sz=128" alt="Amber Logo" class="w-4 h-4 object-contain" onerror="this.style.display='none'">
+            <span class="text-xs font-mono font-semibold text-swissInk group-hover:text-swissRed tracking-wider">AMBER</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- ATS Core Competencies Strip (Visible cleanly in Print/PDF) -->
+      <div class="hidden print-only print-reset-card">
+        <div class="text-xs font-mono font-bold uppercase tracking-wider mb-1.5">CORE COMPETENCIES &amp; TECHNICAL STACK (ATS SUMMARY)</div>
+        <p class="text-xs text-[#374151]">
+          Performance Marketing • PPC Account Management • Paid Media Buying (Google Ads, Search, Performance Max, Shopping, Meta Ads, TikTok Ads, eMAG Ads) • Agency Coordination &amp; Campaign Governance • ROAS &amp; CAC Optimization • Conversion Rate Optimization (CRO) • A/B Testing • Google Tag Manager (Web &amp; Server-Side) • Google Analytics 4 (GA4) • Google Consent Mode v2 • Measurement Protocol (Refund Sync) • Feed Management (Channable, Google Merchant Center, ProductHero) • Affiliate Marketing Governance (2Performant) • BigQuery (SQL) • Looker Studio • Quality Assurance (QA)
+        </p>
+      </div>
+
+      <!-- Swiss KPI Summary Matrix (4-Cell Divided Table) -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border border-swissInk bg-white divide-y sm:divide-y-0 sm:divide-x divide-swissRule print-linear-grid">
+        <div class="p-5 flex flex-col justify-between print-reset-card">
+          <div class="flex items-center justify-between text-[10px] font-mono text-swissMuted uppercase tracking-widest">
+            <span data-i18n="metric1_label">SCALĂ ENTERPRISE &amp; PEAK</span>
+            <span>KPI.01</span>
+          </div>
+          <div class="mt-3 text-2xl sm:text-[1.6rem] font-black tracking-tight text-swissInk tabular-nums">
+            Black Friday &amp; Q4
+          </div>
+          <p class="mt-1.5 text-xs text-swissMuted" data-i18n="metric1_sub">
+            Farmec S.A. (farmec.ro &amp; gerovital.eu) &amp; eMAG Ads
+          </p>
+        </div>
+
+        <div class="p-5 flex flex-col justify-between print-reset-card">
+          <div class="flex items-center justify-between text-[10px] font-mono text-swissMuted uppercase tracking-widest">
+            <span data-i18n="metric2_label">EXPERIENȚĂ MULTI-SECTOR</span>
+            <span>KPI.02</span>
+          </div>
+          <div class="mt-3 text-2xl sm:text-[1.6rem] font-black tracking-tight text-swissInk tabular-nums">
+            Farmec • BT • Yardi
+          </div>
+          <p class="mt-1.5 text-xs text-swissMuted" data-i18n="metric2_sub">
+            E-Commerce FMCG, Banking &amp; US Real Estate (Apartments)
+          </p>
+        </div>
+
+        <div class="p-5 flex flex-col justify-between print-reset-card">
+          <div class="flex items-center justify-between text-[10px] font-mono text-swissMuted uppercase tracking-widest">
+            <span data-i18n="metric3_label">QA, TRACKING &amp; STOCURI</span>
+            <span>KPI.03</span>
+          </div>
+          <div class="mt-3 text-2xl sm:text-[1.6rem] font-black tracking-tight text-swissRed tabular-nums">
+            GTM / GA4 / GMC
+          </div>
+          <p class="mt-1.5 text-xs text-swissMuted" data-i18n="metric3_sub">
+            Consent v2, Local Feeds &amp; Refunds
+          </p>
+        </div>
+
+        <div class="p-5 flex flex-col justify-between print-reset-card">
+          <div class="flex items-center justify-between text-[10px] font-mono text-swissMuted uppercase tracking-widest">
+            <span data-i18n="metric4_label">MEDII VERIFICATE PORTOFOLIU</span>
+            <span>KPI.04</span>
+          </div>
+          <div class="mt-3 text-2xl sm:text-[1.6rem] font-black tracking-tight text-swissGreen tabular-nums">
+            3.26x – 3.75x
+          </div>
+          <p class="mt-1.5 text-xs text-swissMuted" data-i18n="metric4_sub">
+            L'incontro (3.26x ROAS) &amp; BuyInRomania (49.06 RON CPL)
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 01: EMPIRICAL PERFORMANCE REPORTS (SWISS CHART & AUDIT TABLE) -->
+    <section id="trajectories" class="space-y-6 pt-8 swiss-section-rule">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div class="flex items-start gap-4">
+          <span class="font-mono text-3xl sm:text-4xl font-bold text-swissRed leading-none">01</span>
+          <div>
+            <div class="text-[11px] font-mono font-bold text-swissMuted uppercase tracking-widest">
+              EMPIRICAL PERFORMANCE REPORTS
+            </div>
+            <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-swissInk mt-1" data-i18n="sec1_title">
+              Evoluție &amp; Rezultate Verificate (Portofoliu Privat)
+            </h2>
+          </div>
+        </div>
+        <p class="text-xs font-mono text-swissMuted max-w-md border-l border-swissRule pl-3" data-i18n="sec1_note">
+          Date extrase din exporturile reale ale conturilor gestionate în portofoliul privat (fără date confidențiale ale angajatorilor corporate).
+        </p>
+      </div>
+
+      <!-- Swiss Report Selector Tabs -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 border border-swissInk bg-white divide-y sm:divide-y-0 sm:divide-x divide-swissRule no-print" id="client-tabs">
+        <button onclick="selectClient('retail-fashion')" id="tab-retail-fashion" class="client-tab text-left p-4 bg-swissInk text-white transition-colors cursor-pointer">
+          <div class="flex items-center justify-between">
+            <span class="text-[11px] font-mono font-bold uppercase tracking-wider text-swissRed">PROIECT A</span>
+            <span class="text-[11px] font-mono font-bold px-1.5 py-0.5 bg-white text-swissInk tabular-nums">3.26x ROAS</span>
+          </div>
+          <div class="mt-2.5 text-sm font-bold" data-i18n="tab_a_title">L'incontro (HoReCa)</div>
+          <div class="text-xs opacity-75 mt-0.5 font-mono" data-i18n="tab_a_sub">Meta Ads • 229 Comenzi</div>
+        </button>
+
+        <button onclick="selectClient('home-living')" id="tab-home-living" class="client-tab text-left p-4 bg-white text-swissInk hover:bg-swissMutedBg transition-colors cursor-pointer">
+          <div class="flex items-center justify-between">
+            <span class="text-[11px] font-mono font-bold uppercase tracking-wider text-swissMuted">PROIECT B</span>
+            <span class="text-[11px] font-mono font-bold px-1.5 py-0.5 bg-swissMutedBg text-swissGreen tabular-nums">49.06 RON CPL</span>
+          </div>
+          <div class="mt-2.5 text-sm font-bold" data-i18n="tab_b_title">BuyInRomania (Real Estate)</div>
+          <div class="text-xs text-swissMuted mt-0.5 font-mono" data-i18n="tab_b_sub">Meta Lead Gen • 120 Leads</div>
+        </button>
+
+        <button onclick="selectClient('b2b-services')" id="tab-b2b-services" class="client-tab text-left p-4 bg-white text-swissInk hover:bg-swissMutedBg transition-colors cursor-pointer">
+          <div class="flex items-center justify-between">
+            <span class="text-[11px] font-mono font-bold uppercase tracking-wider text-swissMuted">PROIECT C</span>
+            <span class="text-[11px] font-mono font-bold px-1.5 py-0.5 bg-swissMutedBg text-swissInk tabular-nums">3.75x ROAS</span>
+          </div>
+          <div class="mt-2.5 text-sm font-bold" data-i18n="tab_c_title">DualHome.ro (Home &amp; Deco)</div>
+          <div class="text-xs text-swissMuted mt-0.5 font-mono" data-i18n="tab_c_sub">777 Comenzi • 302.440 RON</div>
+        </button>
+
+        <button onclick="selectClient('fmcg-d2c')" id="tab-fmcg-d2c" class="client-tab text-left p-4 bg-white text-swissInk hover:bg-swissMutedBg transition-colors cursor-pointer">
+          <div class="flex items-center justify-between">
+            <span class="text-[11px] font-mono font-bold uppercase tracking-wider text-swissMuted">PROIECT D</span>
+            <span class="text-[11px] font-mono font-bold px-1.5 py-0.5 bg-swissMutedBg text-swissRed">GTM Migration</span>
+          </div>
+          <div class="mt-2.5 text-sm font-bold" data-i18n="tab_d_title">Sunday Bites (sundaybites.ro)</div>
+          <div class="text-xs text-swissMuted mt-0.5 font-mono" data-i18n="tab_d_sub">wetracked.io → GTM &amp; Q4 Stack</div>
+        </button>
+
+        <button onclick="selectClient('smart-home')" id="tab-smart-home" class="client-tab text-left p-4 bg-white text-swissInk hover:bg-swissMutedBg transition-colors cursor-pointer">
+          <div class="flex items-center justify-between">
+            <span class="text-[11px] font-mono font-bold uppercase tracking-wider text-swissMuted">PROIECT E</span>
+            <span class="text-[11px] font-mono font-bold px-1.5 py-0.5 bg-swissMutedBg text-swissGreen tabular-nums">4.69x Meta ROAS</span>
+          </div>
+          <div class="mt-2.5 text-sm font-bold" data-i18n="tab_e_title">Toate Smart (Smart Home)</div>
+          <div class="text-xs text-swissMuted mt-0.5 font-mono" data-i18n="tab_e_sub">+101% Rev Meta • CSV Tool</div>
+        </button>
+      </div>
+
+      <!-- Swiss Report Inspection Sheet -->
+      <div class="swiss-panel border-swissInk p-6 sm:p-8 print-reset-card">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center print-linear-grid">
+          <!-- Left Report Narrative & KPI Table -->
+          <div class="lg:col-span-5 space-y-5">
+            <div class="inline-block px-2.5 py-1 bg-swissInk text-white text-[11px] font-mono font-bold uppercase tracking-widest" id="chart-badge">
+              PROIECT A | FASHION &amp; APPAREL
+            </div>
+            <h3 class="text-xl sm:text-2xl font-extrabold tracking-tight text-swissInk leading-snug" id="chart-title">
+              Restructurare feed &amp; campanii PMax / Meta la 3.56x ROAS
+            </h3>
+            <p class="text-sm text-swissMuted leading-relaxed" id="chart-desc">
+              Eliminarea suprapunerii audiențelor între campaniile de prospectare și retargeting, separarea SKU-urilor pe performanță și calibrarea semnalelor de conversie în GA4.
+            </p>
+            <div class="grid grid-cols-3 border border-swissInk divide-x divide-swissRule bg-swissPaper">
+              <div class="p-3">
+                <div class="text-[10px] font-mono font-bold text-swissMuted uppercase" id="stat1-label">ROAS Verificat</div>
+                <div class="text-base sm:text-lg font-black font-mono text-swissGreen mt-1 tabular-nums" id="stat1-val">3.56x</div>
+              </div>
+              <div class="p-3">
+                <div class="text-[10px] font-mono font-bold text-swissMuted uppercase" id="stat2-label">Canale</div>
+                <div class="text-base sm:text-lg font-black font-mono text-swissInk mt-1 tabular-nums" id="stat2-val">Meta + PMax</div>
+              </div>
+              <div class="p-3">
+                <div class="text-[10px] font-mono font-bold text-swissMuted uppercase" id="stat3-label">Tip Proiect</div>
+                <div class="text-base sm:text-lg font-black font-mono text-swissRed mt-1 tabular-nums" id="stat3-val">E-Commerce</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Swiss Technical Audit Table (No fabricated monthly curves) -->
+          <div class="lg:col-span-7 bg-swissPaper border border-swissRule p-4 sm:p-5 no-print">
+            <div class="flex items-center justify-between pb-3 mb-3 border-b border-swissRule">
+              <span class="text-[11px] font-mono font-bold text-swissInk uppercase tracking-wider" id="svg-chart-caption">FIȘĂ EXECUȚIE (STARE INIȚIALĂ → CE AM IMPLEMENTAT)</span>
+              <span class="text-[11px] font-mono font-bold text-swissGreen uppercase" id="svg-chart-trend">✓ VERIFIED SNAPSHOT</span>
+            </div>
+            <div id="trajectory-svg-container" class="w-full flex items-center justify-center"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 02: OPERATIONAL & QA SYNERGY + INTERACTIVE TECHNICAL SCHEMATIC -->
+    <section id="evolution" class="space-y-6 pt-8 swiss-section-rule">
+      <div class="flex items-start gap-4">
+        <span class="font-mono text-3xl sm:text-4xl font-bold text-swissRed leading-none">02</span>
+        <div>
+          <div class="text-[11px] font-mono font-bold text-swissMuted uppercase tracking-widest">
+            OPERATIONAL &amp; QA SYNERGY
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-swissInk mt-1" data-i18n="sec2_title">
+            Cum se îmbină experiența Corporate, QA &amp; Raportare cu Marketingul și Analytics-ul
+          </h2>
+        </div>
+      </div>
+
+      <!-- 3 Swiss Grid Pillars -->
+      <div class="grid grid-cols-1 md:grid-cols-3 border border-swissInk bg-white divide-y md:divide-y-0 md:divide-x divide-swissRule print-linear-grid">
+        <div class="p-6 space-y-3 print-reset-card">
+          <div class="flex items-center justify-between pb-2 border-b border-swissRule">
+            <span class="text-xs font-mono font-bold text-swissRed">01 / QA DISCIPLINE</span>
+            <span class="text-[11px] font-mono text-swissMuted">PTW &amp; Amber → GTM</span>
+          </div>
+          <h3 class="text-base font-extrabold text-swissInk" data-i18n="syn1_title">
+            Disciplină de Quality Assurance în Tracking
+          </h3>
+          <p class="text-xs sm:text-[13px] text-swissMuted leading-relaxed" data-i18n="syn1_desc">
+            Experiența ca Sr. QA Tester (PTW România) și QA Tester (Amber) se traduce direct în auditarea riguroasă a Data Layer-ului, eliminarea evenimentelor duplicate în GTM, validarea Consent Mode v2 și testarea cap-coadă a checkout-ului înainte de scalarea bugetelor.
+          </p>
+        </div>
+
+        <div class="p-6 space-y-3 print-reset-card">
+          <div class="flex items-center justify-between pb-2 border-b border-swissRule">
+            <span class="text-xs font-mono font-bold text-swissRed">02 / REPORTING</span>
+            <span class="text-[11px] font-mono text-swissMuted">Bosch → Looker &amp; Sheets</span>
+          </div>
+          <h3 class="text-base font-extrabold text-swissInk" data-i18n="syn2_title">
+            Disciplină de Raportare &amp; Structurare Date
+          </h3>
+          <p class="text-xs sm:text-[13px] text-swissMuted leading-relaxed" data-i18n="syn2_desc">
+            Experiența ca Working Student la Bosch Romania (Jucu) a pus bazele lucrului riguros cu rapoarte, tabele de date și urmărirea indicatorilor operaționali. Această structură se vede astăzi în modul în care construiesc rapoarte de performanță (Looker Studio, Excel, BigQuery) și monitorizez bugetele PPC.
+          </p>
+        </div>
+
+        <div class="p-6 space-y-3 print-reset-card">
+          <div class="flex items-center justify-between pb-2 border-b border-swissRule">
+            <span class="text-xs font-mono font-bold text-swissRed">03 / GOVERNANCE</span>
+            <span class="text-[11px] font-mono text-swissMuted">BT &amp; Yardi → Scale</span>
+          </div>
+          <h3 class="text-base font-extrabold text-swissInk" data-i18n="syn3_title">
+            Guvernanță &amp; PPC Account Management
+          </h3>
+          <p class="text-xs sm:text-[13px] text-swissMuted leading-relaxed" data-i18n="syn3_desc">
+            Rolul de PPC Account Manager în medii bancare strict reglementate (Banca Transilvania) și operarea campaniilor pe piețe competitive din SUA (Yardi US Apartments) asigură rigoare în brief-uri, coordonarea agențiilor și guvernanța conturilor PPC.
+          </p>
+        </div>
+      </div>
+
+      <!-- Full-Width Swiss Technical Architecture Schematic Inspector -->
+      <div class="swiss-panel border-swissInk p-6 sm:p-7 space-y-5 no-print">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 border-b-2 border-swissInk">
+          <div>
+            <span class="text-[11px] font-mono font-bold text-swissRed uppercase tracking-widest">SYSTEM SCHEMATIC // DATA PIPELINE &amp; QA AUDIT</span>
+            <h3 class="text-base sm:text-lg font-extrabold text-swissInk mt-1" data-i18n="blueprint_title">
+              Inspector Flux Date &amp; Tracking (Selectează un nod pentru detalii QA &amp; payload)
+            </h3>
+          </div>
+          <span class="text-[11px] font-mono font-semibold text-swissInk bg-swissPaper px-2.5 py-1 border border-swissRule uppercase">NODE INSPECTOR [01–05]</span>
+        </div>
+
+        <!-- 5 Swiss Connected Nodes -->
+        <div class="grid grid-cols-1 sm:grid-cols-5 border border-swissInk divide-y sm:divide-y-0 sm:divide-x divide-swissRule" id="blueprint-nodes">
+          <button onclick="selectBlueprintNode(0)" id="bp-node-0" class="bp-node text-left p-3.5 bg-swissInk text-white transition-colors cursor-pointer">
+            <div class="text-[10px] font-mono font-bold text-swissRed">01 // PRIVACY</div>
+            <div class="text-xs font-bold mt-1">Consent Mode v2</div>
+          </button>
+          <button onclick="selectBlueprintNode(1)" id="bp-node-1" class="bp-node text-left p-3.5 bg-white text-swissInk hover:bg-swissMutedBg transition-colors cursor-pointer">
+            <div class="text-[10px] font-mono font-bold text-swissMuted">02 // DATA LAYER</div>
+            <div class="text-xs font-bold mt-1">QA &amp; Deduplicare</div>
+          </button>
+          <button onclick="selectBlueprintNode(2)" id="bp-node-2" class="bp-node text-left p-3.5 bg-white text-swissInk hover:bg-swissMutedBg transition-colors cursor-pointer">
+            <div class="text-[10px] font-mono font-bold text-swissMuted">03 // SERVER-SIDE</div>
+            <div class="text-xs font-bold mt-1">GTM Server &amp; CAPI</div>
+          </button>
+          <button onclick="selectBlueprintNode(3)" id="bp-node-3" class="bp-node text-left p-3.5 bg-white text-swissInk hover:bg-swissMutedBg transition-colors cursor-pointer">
+            <div class="text-[10px] font-mono font-bold text-swissMuted">04 // ATTRIBUTION</div>
+            <div class="text-xs font-bold mt-1">Luigi's Box &amp; PayU</div>
+          </button>
+          <button onclick="selectBlueprintNode(4)" id="bp-node-4" class="bp-node text-left p-3.5 bg-white text-swissInk hover:bg-swissMutedBg transition-colors cursor-pointer">
+            <div class="text-[10px] font-mono font-bold text-swissMuted">05 // ERP SYNC</div>
+            <div class="text-xs font-bold mt-1">GA4 Refund Sync</div>
+          </button>
+        </div>
+
+        <!-- Active Node Specification Sheet -->
+        <div class="bg-swissPaper border border-swissRule p-5 grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch">
+          <div class="lg:col-span-7 space-y-2 flex flex-col justify-between">
+            <div class="space-y-1.5">
+              <div class="text-[11px] font-mono font-bold text-swissRed tracking-wider" id="bp-detail-tag">NOD 01 // GOOGLE CONSENT MODE V2 &amp; CMP QA</div>
+              <h4 class="text-sm sm:text-base font-extrabold text-swissInk" id="bp-detail-title">
+                Validare semnale ad_user_data &amp; ad_personalization înainte de declanșarea tag-urilor
+              </h4>
+              <p class="text-xs sm:text-[13px] text-swissMuted leading-relaxed" id="bp-detail-desc">
+                Auditarea integrării CookieScript / CookieYes cu Google Tag Manager pentru a garanta că tag-urile respectă starea consimțământului, activând modelarea comportamentală în GA4 și Google Ads fără pierderi ilegale de date.
+              </p>
+            </div>
+            <div class="bg-white border-l-4 border-swissGreen p-3 font-mono text-[11px] text-swissInk">
+              <span class="text-swissGreen font-bold uppercase text-[10px] tracking-wider block mb-1">QA Verification Protocol:</span>
+              <div id="bp-detail-check" class="leading-relaxed">✓ Tag Assistant Consent State: Granted/Denied verified<br>✓ Zero declanșări neautorizate înainte de interacțiunea CMP</div>
+            </div>
+          </div>
+
+          <!-- Technical Payload / Code Snippet Preview -->
+          <div class="lg:col-span-5 bg-swissInk text-white p-4 font-mono text-[11px] flex flex-col justify-between overflow-x-auto">
+            <div class="flex items-center justify-between pb-2 mb-2 border-b border-white/15 text-[10px] text-swissRule uppercase tracking-wider">
+              <span id="bp-code-label">GTM / DATALAYER PAYLOAD</span>
+              <span class="text-swissRed font-bold">JSON / JS</span>
+            </div>
+            <pre id="bp-detail-code" class="text-[11px] leading-relaxed text-emerald-300 whitespace-pre-wrap">gtag('consent', 'update', {
+  'ad_storage': 'granted',
+  'ad_user_data': 'granted',
+  'ad_personalization': 'granted',
+  'analytics_storage': 'granted'
+});</pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 03: GRANULAR TECHNICAL SCENARIOS (DEDUPLICATED FROM CV) -->
+    <section id="achievements" class="space-y-6 pt-8 swiss-section-rule">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div class="flex items-start gap-4">
+          <span class="font-mono text-3xl sm:text-4xl font-bold text-swissRed leading-none">03</span>
+          <div>
+            <div class="text-[11px] font-mono font-bold text-swissMuted uppercase tracking-widest">
+              TECHNICAL IMPLEMENTATION SCENARIOS
+            </div>
+            <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-swissInk mt-1" data-i18n="sec3_title">
+              Implementări Tehnice &amp; Workflow-uri Granulare
+            </h2>
+          </div>
+        </div>
+
+        <!-- 4 Filter Buttons + All -->
+        <div class="flex flex-wrap gap-1.5 no-print" id="case-filter-group">
+          <button onclick="filterAchievements('all')" id="filter-all" class="filter-btn px-3 py-1.5 bg-swissInk text-white font-mono text-xs font-bold uppercase tracking-wider transition-colors cursor-pointer" data-i18n="filter_all">
+            Toate (4)
+          </button>
+          <button onclick="filterAchievements('enterprise')" id="filter-enterprise" class="filter-btn px-3 py-1.5 bg-white border border-swissRule hover:border-swissInk text-swissInk font-mono text-xs uppercase tracking-wider transition-colors cursor-pointer" data-i18n="filter_enterprise">
+            Feeds &amp; Afiliere
+          </button>
+          <button onclick="filterAchievements('paid')" id="filter-paid" class="filter-btn px-3 py-1.5 bg-white border border-swissRule hover:border-swissInk text-swissInk font-mono text-xs uppercase tracking-wider transition-colors cursor-pointer" data-i18n="filter_paid">
+            Account Governance
+          </button>
+          <button onclick="filterAchievements('tracking')" id="filter-tracking" class="filter-btn px-3 py-1.5 bg-white border border-swissRule hover:border-swissInk text-swissInk font-mono text-xs uppercase tracking-wider transition-colors cursor-pointer" data-i18n="filter_tracking">
+            Tracking &amp; Attribution
+          </button>
+          <button onclick="filterAchievements('serverside')" id="filter-serverside" class="filter-btn px-3 py-1.5 bg-white border border-swissRule hover:border-swissInk text-swissInk font-mono text-xs uppercase tracking-wider transition-colors cursor-pointer" data-i18n="filter_serverside">
+            Server-Side &amp; Refunds
+          </button>
+        </div>
+      </div>
+
+      <!-- Case Studies Container -->
+      <div class="grid grid-cols-1 gap-6 print-linear-grid" id="achievements-list"></div>
+    </section>
+
+    <!-- SECTION 04: EXPERIENCE, CERTIFICATIONS & EDUCATION (CV) -->
+    <section id="experience" class="space-y-8 pt-8 swiss-section-rule">
+      <div class="flex items-start gap-4">
+        <span class="font-mono text-3xl sm:text-4xl font-bold text-swissRed leading-none">04</span>
+        <div>
+          <div class="text-[11px] font-mono font-bold text-swissMuted uppercase tracking-widest">
+            CURRICULUM VITAE &amp; CREDENTIALS
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-swissInk mt-1" data-i18n="sec4_title">
+            Experiență Profesională, Certificări &amp; Educație
+          </h2>
+        </div>
+      </div>
+
+      <!-- Primary Strategic Roles -->
+      <div class="space-y-5">
+        <!-- Role 1: Farmec S.A. -->
+        <div class="swiss-panel swiss-panel-interactive p-6 print-reset-card">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-swissRule">
+            <div class="flex items-start gap-3.5">
+              <a href="https://www.farmec.ro" target="_blank" rel="noopener noreferrer" title="Vizitează farmec.ro" class="w-11 h-11 bg-swissPaper border border-swissRule hover:border-swissInk flex items-center justify-center p-1.5 shrink-0 mt-0.5 transition-colors no-print">
+                <img src="https://www.google.com/s2/favicons?domain=farmec.ro&sz=128" alt="Farmec S.A. Logo" class="w-7 h-7 object-contain">
+              </a>
+              <div>
+                <div class="flex flex-wrap items-center gap-2">
+                  <h3 class="text-lg font-extrabold text-swissInk" data-i18n="role1_title">
+                    PPC Specialist | Performance Marketing
+                  </h3>
+                  <span class="px-2 py-0.5 text-[10px] font-mono font-bold bg-swissInk text-white uppercase">
+                    FULL-TIME
+                  </span>
+                </div>
+                <p class="text-sm font-mono text-swissMuted mt-1">
+                  <a href="https://www.farmec.ro" target="_blank" rel="noopener noreferrer" class="text-swissInk font-bold hover:text-swissRed transition-colors">FARMEC SA</a> (<a href="https://www.farmec.ro" target="_blank" rel="noopener noreferrer" class="underline hover:text-swissRed">farmec.ro</a>, <a href="https://www.gerovital.eu" target="_blank" rel="noopener noreferrer" class="underline hover:text-swissRed">gerovital.eu</a>) • Cluj-Napoca
+                </p>
+              </div>
+            </div>
+            <div class="text-xs font-mono font-bold text-swissInk bg-swissPaper px-3 py-1.5 border border-swissRule self-start sm:self-center" data-i18n="role1_period">
+              Nov 2025 / Prezent
+            </div>
+          </div>
+
+          <ul class="mt-4 space-y-2 text-sm text-swissMuted list-none" id="role1-bullets"></ul>
+        </div>
+
+        <!-- Role 2: Freelance Paid Traffic & Analytics Consultant -->
+        <div class="swiss-panel swiss-panel-interactive p-6 print-reset-card">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-swissRule">
+            <div class="flex items-start gap-3.5">
+              <div class="w-11 h-11 bg-swissInk text-white flex items-center justify-center font-mono text-xs font-bold shrink-0 mt-0.5 no-print">
+                AN
+              </div>
+              <div>
+                <div class="flex flex-wrap items-center gap-2">
+                  <h3 class="text-lg font-extrabold text-swissInk" data-i18n="role2_title">
+                    Freelance Paid Media &amp; Tracking Consultant (Non-Competing Verticals)
+                  </h3>
+                  <span class="px-2 py-0.5 text-[10px] font-mono font-bold bg-swissGreen text-white uppercase">
+                    CONSULTING
+                  </span>
+                </div>
+                <p class="text-sm font-mono text-swissMuted mt-1">
+                  Independent / E-Commerce &amp; B2B Growth • România &amp; UE
+                </p>
+              </div>
+            </div>
+            <div class="text-xs font-mono font-bold text-swissInk bg-swissPaper px-3 py-1.5 border border-swissRule self-start sm:self-center" data-i18n="role2_period">
+              2024 / Prezent (Consultanță Punctuală)
+            </div>
+          </div>
+
+          <ul class="mt-4 space-y-2 text-sm text-swissMuted list-none" id="role2-bullets"></ul>
+        </div>
+
+        <!-- Role 3: Banca Transilvania -->
+        <div class="swiss-panel swiss-panel-interactive p-6 print-reset-card">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-swissRule">
+            <div class="flex items-start gap-3.5">
+              <a href="https://www.bancatransilvania.ro" target="_blank" rel="noopener noreferrer" title="Vizitează bancatransilvania.ro" class="w-11 h-11 bg-swissPaper border border-swissRule hover:border-swissInk flex items-center justify-center p-1.5 shrink-0 mt-0.5 transition-colors no-print">
+                <img src="https://www.google.com/s2/favicons?domain=bancatransilvania.ro&sz=128" alt="Banca Transilvania Logo" class="w-7 h-7 object-contain">
+              </a>
+              <div>
+                <div class="flex flex-wrap items-center gap-2">
+                  <h3 class="text-lg font-extrabold text-swissInk" data-i18n="role3_title">
+                    PPC Account Manager &amp; Online Marketing Specialist (Bank Officer)
+                  </h3>
+                  <span class="px-2 py-0.5 text-[10px] font-mono font-bold bg-swissPaper text-swissInk border border-swissRule uppercase">
+                    BANKING &amp; PPC ACCOUNT MANAGEMENT
+                  </span>
+                </div>
+                <p class="text-sm font-mono text-swissMuted mt-1">
+                  <a href="https://www.bancatransilvania.ro" target="_blank" rel="noopener noreferrer" class="text-swissInk font-bold hover:text-swissRed transition-colors">Banca Transilvania</a> • Cluj-Napoca
+                </p>
+              </div>
+            </div>
+            <div class="text-xs font-mono font-bold text-swissInk bg-swissPaper px-3 py-1.5 border border-swissRule self-start sm:self-center" data-i18n="role3_period">
+              Aug 2024 / Sep 2025
+            </div>
+          </div>
+
+          <ul class="mt-4 space-y-2 text-sm text-swissMuted list-none" id="role3-bullets"></ul>
+        </div>
+
+        <!-- Role 4: Yardi România -->
+        <div class="swiss-panel swiss-panel-interactive p-6 print-reset-card">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-swissRule">
+            <div class="flex items-start gap-3.5">
+              <a href="https://www.yardi.com" target="_blank" rel="noopener noreferrer" title="Vizitează yardi.com" class="w-11 h-11 bg-swissPaper border border-swissRule hover:border-swissInk flex items-center justify-center p-1.5 shrink-0 mt-0.5 transition-colors no-print">
+                <img src="https://www.google.com/s2/favicons?domain=yardi.com&sz=128" alt="Yardi Romania Logo" class="w-7 h-7 object-contain">
+              </a>
+              <div>
+                <div class="flex flex-wrap items-center gap-2">
+                  <h3 class="text-lg font-extrabold text-swissInk" data-i18n="role4_title">
+                    PPC Specialist (anterior PPC Specialist Intern)
+                  </h3>
+                  <span class="px-2 py-0.5 text-[10px] font-mono font-bold bg-swissPaper text-swissInk border border-swissRule uppercase">
+                    US REAL ESTATE &amp; APARTMENTS
+                  </span>
+                </div>
+                <p class="text-sm font-mono text-swissMuted mt-1">
+                  <a href="https://www.yardi.com" target="_blank" rel="noopener noreferrer" class="text-swissInk font-bold hover:text-swissRed transition-colors">Yardi Romania</a> • Cluj-Napoca
+                </p>
+              </div>
+            </div>
+            <div class="text-xs font-mono font-bold text-swissInk bg-swissPaper px-3 py-1.5 border border-swissRule self-start sm:self-center" data-i18n="role4_period">
+              Iul 2023 / Aug 2024
+            </div>
+          </div>
+
+          <ul class="mt-4 space-y-2 text-sm text-swissMuted list-none" id="role4-bullets"></ul>
+        </div>
+
+        <!-- Toggle Button for Foundation Roles on Web (Auto-expanded on Print) -->
+        <div class="no-print">
+          <button onclick="toggleFoundationRoles()" id="btn-toggle-foundation" class="w-full py-3 px-4 bg-white hover:bg-swissInk text-swissInk hover:text-white border border-swissInk text-xs font-mono font-bold uppercase tracking-wider flex items-center justify-center gap-2 transition-colors cursor-pointer">
+            <span id="toggle-foundation-text" data-i18n="btn_show_foundation">+ Vezi fundația operațională &amp; QA: Bosch Romania, PTW România, Amber (2021 / 2023)</span>
+          </button>
+        </div>
+
+        <!-- Foundation Roles Container (Hidden on Web by default, Always Printed for ATS) -->
+        <div id="foundation-roles" class="hidden space-y-5">
+          <!-- Role 5: Bosch Romania -->
+          <div class="swiss-panel swiss-panel-interactive p-6 print-reset-card">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-swissRule">
+              <div class="flex items-start gap-3.5">
+                <a href="https://www.bosch.com.ro" target="_blank" rel="noopener noreferrer" title="Vizitează bosch.com.ro" class="w-11 h-11 bg-swissPaper border border-swissRule hover:border-swissInk flex items-center justify-center p-1.5 shrink-0 mt-0.5 transition-colors no-print">
+                  <img src="https://cdn.simpleicons.org/bosch/E20015" alt="Bosch Logo" class="w-7 h-7 object-contain" onerror="this.src='https://www.google.com/s2/favicons?domain=bosch.com&sz=128'">
+                </a>
+                <div>
+                  <div class="flex flex-wrap items-center gap-2">
+                    <h3 class="text-lg font-extrabold text-swissInk" data-i18n="role5_title">
+                      Working Student: Reporting &amp; Operational Support
+                    </h3>
+                    <span class="px-2 py-0.5 text-[10px] font-mono font-bold bg-swissPaper text-swissInk border border-swissRule uppercase">
+                      CORPORATE REPORTING
+                    </span>
+                  </div>
+                  <p class="text-sm font-mono text-swissMuted mt-1">
+                    <a href="https://www.bosch.com.ro" target="_blank" rel="noopener noreferrer" class="text-swissInk font-bold hover:text-swissRed transition-colors">Bosch Romania</a> • Jucu, Cluj
+                  </p>
+                </div>
+              </div>
+              <div class="text-xs font-mono font-bold text-swissInk bg-swissPaper px-3 py-1.5 border border-swissRule self-start sm:self-center" data-i18n="role5_period">
+                Nov 2022 / Iun 2023
+              </div>
+            </div>
+
+            <ul class="mt-4 space-y-2 text-sm text-swissMuted list-none" id="role5-bullets"></ul>
+          </div>
+
+          <!-- Role 6: PTW & Amber -->
+          <div class="swiss-panel swiss-panel-interactive p-6 print-reset-card">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-swissRule">
+              <div class="flex items-start gap-3.5">
+                <div class="flex items-center gap-1.5 shrink-0 mt-0.5 no-print">
+                  <a href="https://www.ptw.com" target="_blank" rel="noopener noreferrer" class="h-10 px-2 bg-swissPaper border border-swissRule hover:border-swissInk flex items-center justify-center transition-colors" title="Vizitează ptw.com">
+                    <svg viewBox="0 0 112 36" class="h-5 w-auto" aria-label="PTW România Logo">
+                      <text x="2" y="29" fill="#464646" font-family="Inter, Arial Black, Impact, sans-serif" font-weight="900" font-size="31" letter-spacing="1.5">PTW</text>
+                      <text x="95" y="13" fill="#464646" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="11">®</text>
+                    </svg>
+                  </a>
+                  <a href="https://amberstudio.com" target="_blank" rel="noopener noreferrer" class="w-10 h-10 bg-swissPaper border border-swissRule hover:border-swissInk flex items-center justify-center p-1.5 transition-colors" title="Vizitează amberstudio.com">
+                    <img src="https://www.google.com/s2/favicons?domain=amberstudio.com&sz=128" alt="Amber Logo" class="w-6 h-6 object-contain">
+                  </a>
+                </div>
+                <div>
+                  <div class="flex flex-wrap items-center gap-2">
+                    <h3 class="text-lg font-extrabold text-swissInk" data-i18n="role6_title">
+                      Sr. QA Tester (PTW România) &amp; QA Tester (Amber)
+                    </h3>
+                    <span class="px-2 py-0.5 text-[10px] font-mono font-bold bg-swissGreen text-white uppercase">
+                      QUALITY ASSURANCE
+                    </span>
+                  </div>
+                  <p class="text-sm font-mono text-swissMuted mt-1">
+                    <a href="https://www.ptw.com" target="_blank" rel="noopener noreferrer" class="text-swissInk font-bold hover:text-swissRed transition-colors">PTW România</a> (Iul 2022 / Oct 2022) &amp; <a href="https://amberstudio.com" target="_blank" rel="noopener noreferrer" class="text-swissInk font-bold hover:text-swissRed transition-colors">Amber</a> (Iul 2021 / Iul 2022) • România
+                  </p>
+                </div>
+              </div>
+              <div class="text-xs font-mono font-bold text-swissInk bg-swissPaper px-3 py-1.5 border border-swissRule self-start sm:self-center" data-i18n="role6_period">
+                Iul 2021 / Oct 2022
+              </div>
+            </div>
+
+            <ul class="mt-4 space-y-2 text-sm text-swissMuted list-none" id="role6-bullets"></ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Education & Official Google Certifications Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 border border-swissInk bg-white divide-y lg:divide-y-0 lg:divide-x divide-swissRule print-linear-grid">
+        <!-- Education Card -->
+        <div class="p-6 space-y-5 print-reset-card">
+          <div class="text-xs font-mono font-bold text-swissRed uppercase tracking-widest pb-2 border-b border-swissRule" data-i18n="edu_label">
+            EDUCAȚIE &amp; STUDII POSTUNIVERSITARE
+          </div>
+
+          <div class="space-y-4">
+            <div class="pb-4 border-b border-swissRule">
+              <div class="flex items-start justify-between gap-2">
+                <h4 class="text-sm sm:text-base font-extrabold text-swissInk" data-i18n="edu1_title">
+                  Program Postuniversitar: Marketing Digital &amp; E-Commerce
+                </h4>
+                <span class="text-[11px] font-mono font-bold text-swissInk bg-swissPaper px-2 py-0.5 border border-swissRule shrink-0">Mar / Apr 2025</span>
+              </div>
+              <p class="text-xs font-mono text-swissMuted mt-1.5">
+                Universitatea Româno-Americană din București
+              </p>
+            </div>
+
+            <div>
+              <div class="flex items-start justify-between gap-2">
+                <h4 class="text-sm sm:text-base font-extrabold text-swissInk" data-i18n="edu2_title">
+                  Licență (Bachelor's Degree): Comunicare, Relații Publice și Publicitate
+                </h4>
+                <span class="text-[11px] font-mono font-bold text-swissInk bg-swissPaper px-2 py-0.5 border border-swissRule shrink-0">Oct 2020 / Iun 2023</span>
+              </div>
+              <p class="text-xs font-mono text-swissMuted mt-1.5">
+                Universitatea „Babeș-Bolyai” din Cluj-Napoca (FSPAC)
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Official Google & Skillshop Certifications Card -->
+        <div class="p-6 space-y-4 print-reset-card">
+          <div class="flex items-center justify-between pb-2 border-b border-swissRule">
+            <span class="text-xs font-mono font-bold text-swissGreen uppercase tracking-widest" data-i18n="cert_label">
+              CERTIFICĂRI &amp; ACREDITĂRI OFICIALE (GOOGLE / SKILLSHOP)
+            </span>
+            <span class="text-[10px] font-mono font-bold bg-swissGreen text-white px-2 py-0.5">VERIFIED</span>
+          </div>
+
+          <ul class="space-y-2.5 text-xs sm:text-sm text-swissMuted list-none" id="certifications-list"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 05: PLATFORMS & TECHNICAL STACK -->
+    <section id="stack" class="space-y-6 pt-8 swiss-section-rule">
+      <div class="flex items-start gap-4">
+        <span class="font-mono text-3xl sm:text-4xl font-bold text-swissRed leading-none">05</span>
+        <div>
+          <div class="text-[11px] font-mono font-bold text-swissMuted uppercase tracking-widest">
+            TECHNICAL &amp; MEDIA STACK
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-swissInk mt-1" data-i18n="sec5_title">
+            Ecosistem Platforme, Tracking &amp; Automatizare
+          </h2>
+        </div>
+      </div>
+
+      <!-- Official Platforms & Tools Logo Directory Grid (Clickable to Homepages) -->
+      <div class="swiss-panel border-swissInk p-5 sm:p-6 space-y-4 no-print">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-3 border-b border-swissRule">
+          <span class="text-xs font-mono font-bold text-swissInk uppercase tracking-widest" data-i18n="platforms_logo_label">
+            PLATFORME &amp; INSTRUMENTE UTILIZATE ZILNIC (CLICK PENTRU PAGINA OFICIALĂ)
+          </span>
+          <span class="text-[11px] font-mono text-swissMuted uppercase">PAID MEDIA • ANALYTICS • FEEDS</span>
+        </div>
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5" id="official-platforms-grid"></div>
+      </div>
+
+      <!-- 4-Quadrant Swiss Technical Matrix -->
+      <div class="grid grid-cols-1 md:grid-cols-2 border border-swissInk bg-white divide-y md:divide-y-0 md:divide-x divide-swissRule print-linear-grid">
+        <div class="p-6 space-y-3 border-b border-swissRule print-reset-card">
+          <div class="text-xs font-mono font-bold text-swissRed uppercase tracking-widest" data-i18n="stack1_title">
+            01 // Paid Acquisition &amp; Retail Media
+          </div>
+          <div class="flex flex-wrap gap-1.5" id="stack-paid"></div>
+        </div>
+
+        <div class="p-6 space-y-3 border-b border-swissRule print-reset-card">
+          <div class="text-xs font-mono font-bold text-swissRed uppercase tracking-widest" data-i18n="stack2_title">
+            02 // Tracking, Server-Side &amp; Privacy
+          </div>
+          <div class="flex flex-wrap gap-1.5" id="stack-tracking"></div>
+        </div>
+
+        <div class="p-6 space-y-3 print-reset-card">
+          <div class="text-xs font-mono font-bold text-swissRed uppercase tracking-widest" data-i18n="stack3_title">
+            03 // Feed Management, CRO &amp; Afiliere
+          </div>
+          <div class="flex flex-wrap gap-1.5" id="stack-feeds"></div>
+        </div>
+
+        <div class="p-6 space-y-3 print-reset-card">
+          <div class="text-xs font-mono font-bold text-swissRed uppercase tracking-widest" data-i18n="stack4_title">
+            04 // Data Analysis, SQL &amp; Reporting
+          </div>
+          <div class="flex flex-wrap gap-1.5" id="stack-data"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SWISS EDITORIAL COLOPHON / FOOTER -->
+    <footer class="pt-6 border-t-2 border-swissInk flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs font-mono text-swissMuted no-print">
+      <div>
+        <span class="text-swissInk font-bold uppercase">Alexandru Nicorici</span> • Performance Marketing &amp; Analytics • Cluj-Napoca
+      </div>
+      <div class="flex flex-wrap items-center gap-4">
+        <a href="mailto:alexandrunicorici@gmail.com" class="hover:text-swissRed underline underline-offset-2 transition-colors">alexandrunicorici@gmail.com</a>
+        <a href="https://www.linkedin.com/in/alexandru-nicorici-91519a16b" target="_blank" rel="noopener noreferrer" class="hover:text-swissRed underline underline-offset-2 transition-colors">LinkedIn ↗</a>
+        <button onclick="window.print()" class="text-swissInk font-bold hover:text-swissRed uppercase cursor-pointer">Export CV / PDF</button>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- Swiss Toast Notification Box (No alert() used) -->
+  <div id="toast-box" class="fixed bottom-6 right-6 z-50 hidden bg-swissInk text-white border-l-4 border-swissRed px-4 py-3 shadow-xl font-mono text-xs flex items-center gap-2.5 no-print">
+    <span class="w-2 h-2 bg-swissRed"></span>
+    <span id="toast-message">Adresa de email a fost copiată în clipboard!</span>
+  </div>
+
+  <script>
+    let currentLang = 'ro';
+    let currentClientKey = 'retail-fashion';
+    let currentFilter = 'all';
+    let currentBpNode = 0;
+
+    // --- UI TRANSLATIONS ---
+    const uiStrings = {
+      ro: {
+        nav_trajectories: "01. Rapoarte",
+        nav_synergy: "02. Arhitectură",
+        nav_achievements: "03. Scenarii Tehnice",
+        nav_experience: "04. CV & Diplome",
+        nav_stack: "05. Stack",
+        btn_export: "Export CV / PDF",
+        hero_status: "CLUJ-NAPOCA, ROMÂNIA • ENTERPRISE PPC & SERVER-SIDE ANALYTICS",
+        hero_role: "Performance Marketing & Paid Media Specialist | Google Ads, Meta, TikTok, eMAG Ads & GTM/GA4 Architecture",
+        hero_summary: "Gestionez și optimizez bugete de achiziție plătită pentru branduri enterprise și e-commerce, combinând rigoarea QA și sincronizarea stocurilor cu un tracking curat în GTM și GA4. De la medii corporate (Farmec S.A., Banca Transilvania, Yardi) la proiecte D2C și B2B, elimin evenimentele duplicate și optimizez campaniile pe conversii reale (după retururi și anulări).",
+        contact_title: "CONTACT DIRECT & PROFIL",
+        btn_copy_email: "Copiază Adresa Email",
+        brand_strip_label: "COMPANII & EXPERIENȚĂ:",
+        metric1_label: "SCALĂ ENTERPRISE & PEAK",
+        metric1_sub: "Farmec S.A. (farmec.ro & gerovital.eu) & eMAG Ads",
+        metric2_label: "EXPERIENȚĂ MULTI-SECTOR",
+        metric2_sub: "E-Commerce FMCG, Banking & US Real Estate (Apartments)",
+        metric3_label: "QA, TRACKING & STOCURI",
+        metric3_sub: "Consent v2, Local Feeds & Refunds",
+        metric4_label: "MEDII VERIFICATE PORTOFOLIU",
+        metric4_sub: "L'incontro (3.26x ROAS) & BuyInRomania (49.06 RON CPL)",
+        sec1_title: "Evoluție & Rezultate Verificate (Portofoliu Anonimizat)",
+        sec1_note: "Date extrase din exporturile reale ale conturilor gestionate în portofoliul privat (fără date confidențiale ale angajatorilor corporate).",
+        tab_a_title: "L'incontro (HoReCa)",
+        tab_a_sub: "Meta Ads • 229 Comenzi",
+        tab_b_title: "BuyInRomania (Real Estate)",
+        tab_b_sub: "Meta Lead Gen • 120 Leads",
+        tab_c_title: "DualHome.ro (Home & Deco)",
+        tab_c_sub: "777 Comenzi • 302.440 RON",
+        tab_d_title: "Sunday Bites (sundaybites.ro)",
+        tab_d_sub: "wetracked.io → GTM & Q4 Stack",
+        tab_e_title: "Toate Smart (Smart Home)",
+        tab_e_sub: "+101% Rev Meta • CSV Tool",
+        sec2_title: "Cum se îmbină experiența Corporate, QA & Raportare cu Marketingul și Analytics-ul",
+        syn1_title: "Disciplină de Quality Assurance în Tracking",
+        syn1_desc: "Experiența ca Sr. QA Tester (PTW România) și QA Tester (Amber) se traduce direct în auditarea riguroasă a Data Layer-ului, eliminarea evenimentelor duplicate în GTM, validarea Consent Mode v2 și testarea cap-coadă a checkout-ului înainte de scalarea bugetelor.",
+        syn2_title: "Disciplină de Raportare & Structurare Date",
+        syn2_desc: "Experiența ca Working Student la Bosch Romania (Jucu) a pus bazele lucrului riguros cu rapoarte, tabele de date și urmărirea indicatorilor operaționali. Această structură se vede astăzi în modul în care construiesc rapoarte de performanță (Looker Studio, Excel, BigQuery) și monitorizez bugetele PPC.",
+        syn3_title: "Guvernanță & PPC Account Management",
+        syn3_desc: "Rolul de PPC Account Manager în medii bancare strict reglementate (Banca Transilvania) și operarea campaniilor pe piețe competitive din SUA (Yardi US Apartments) asigură rigoare în brief-uri, coordonarea agențiilor și guvernanța conturilor PPC.",
+        blueprint_title: "Inspector Flux Date & Tracking (Selectează un nod pentru detalii QA & payload)",
+        sec3_title: "Implementări Tehnice & Workflow-uri Granulare",
+        filter_all: "Toate (4)",
+        filter_enterprise: "Feeds & Afiliere",
+        filter_paid: "Account Governance",
+        filter_tracking: "Tracking & Attribution",
+        filter_serverside: "Server-Side & Refunds",
+        sec4_title: "Experiență Profesională, Certificări & Educație",
+        role1_title: "PPC Specialist | Performance Marketing",
+        role1_period: "Nov 2025 / Prezent",
+        role2_title: "Freelance Paid Media & Tracking Consultant (Non-Competing Verticals)",
+        role2_period: "2024 / Prezent (Consultanță Punctuală)",
+        role3_title: "PPC Account Manager & Online Marketing Specialist (Bank Officer)",
+        role3_period: "Aug 2024 / Sep 2025",
+        role4_title: "PPC Specialist (anterior PPC Specialist Intern)",
+        role4_period: "Iul 2023 / Aug 2024",
+        role5_title: "Working Student: Reporting & Operational Support",
+        role5_period: "Nov 2022 / Iun 2023",
+        role6_title: "Sr. QA Tester (PTW România) & QA Tester (Amber)",
+        role6_period: "Iul 2021 / Oct 2022",
+        btn_show_foundation: "+ Vezi fundația operațională & QA: Bosch Romania, PTW România, Amber (2021 / 2023)",
+        btn_hide_foundation: "- Ascunde fundația operațională & QA (2021 / 2023)",
+        edu_label: "EDUCAȚIE & STUDII POSTUNIVERSITARE",
+        edu1_title: "Program Postuniversitar: Marketing Digital & E-Commerce",
+        edu2_title: "Licență (Bachelor's Degree): Comunicare, Relații Publice și Publicitate",
+        cert_label: "CERTIFICĂRI & ACREDITĂRI OFICIALE (GOOGLE / SKILLSHOP)",
+        sec5_title: "Ecosistem Platforme, Tracking & Automatizare",
+        platforms_logo_label: "PLATFORME & INSTRUMENTE UTILIZATE ZILNIC (CLICK PENTRU PAGINA OFICIALĂ)",
+        stack1_title: "01 // Paid Acquisition & Retail Media",
+        stack2_title: "02 // Tracking, Server-Side & Privacy",
+        stack3_title: "03 // Feed Management, CRO & Afiliere",
+        stack4_title: "04 // Data Analysis, SQL & Reporting"
+      },
+      en: {
+        nav_trajectories: "01. Reports",
+        nav_synergy: "02. Architecture",
+        nav_achievements: "03. Tech Workflows",
+        nav_experience: "04. CV & Credentials",
+        nav_stack: "05. Stack",
+        btn_export: "Export CV / PDF",
+        hero_status: "CLUJ-NAPOCA, ROMANIA • ENTERPRISE PPC & SERVER-SIDE ANALYTICS",
+        hero_role: "Performance Marketing & Paid Media Specialist | Google Ads, Meta, TikTok, eMAG Ads & GTM/GA4 Architecture",
+        hero_summary: "Managing and optimizing paid acquisition budgets for enterprise and e-commerce brands by combining QA discipline and inventory synchronization with clean GTM and GA4 tracking. From corporate environments (Farmec S.A., Banca Transilvania, Yardi) to D2C and B2B projects, I eliminate duplicate events and optimize campaigns on real post-return conversions.",
+        contact_title: "DIRECT CONTACT & PROFILE",
+        btn_copy_email: "Copy Email Address",
+        brand_strip_label: "COMPANIES & EXPERIENCE:",
+        metric1_label: "ENTERPRISE SCALE & PEAK",
+        metric1_sub: "Farmec S.A. (farmec.ro & gerovital.eu) & eMAG Ads",
+        metric2_label: "MULTI-SECTOR EXPERIENCE",
+        metric2_sub: "FMCG E-Commerce, Banking & US Real Estate (Apartments)",
+        metric3_label: "QA, TRACKING & INVENTORY",
+        metric3_sub: "Consent v2, Local Feeds & Refunds",
+        metric4_label: "VERIFIED PORTFOLIO AVERAGES",
+        metric4_sub: "L'incontro (3.26x ROAS) & BuyInRomania (49.06 RON CPL)",
+        sec1_title: "Verified Project Results (Private Portfolio)",
+        sec1_note: "Metrics extracted directly from verified exports in private-portfolio accounts (excluding confidential corporate employer data).",
+        tab_a_title: "L'incontro (HoReCa)",
+        tab_a_sub: "Meta Ads • 229 Orders",
+        tab_b_title: "BuyInRomania (Real Estate)",
+        tab_b_sub: "Meta Lead Gen • 120 Leads",
+        tab_c_title: "DualHome.ro (Home & Deco)",
+        tab_c_sub: "777 Orders • 302,440 RON",
+        tab_d_title: "Sunday Bites (sundaybites.ro)",
+        tab_d_sub: "wetracked.io → GTM & Q4 Stack",
+        tab_e_title: "Toate Smart (Smart Home)",
+        tab_e_sub: "+101% Meta Rev • CSV Tool",
+        sec2_title: "How Corporate, QA & Reporting Experience Integrates with Marketing & Analytics",
+        syn1_title: "Quality Assurance Discipline in Tracking",
+        syn1_desc: "Experience as Sr. QA Tester (PTW Romania) and QA Tester (Amber) translates directly into rigorous Data Layer auditing, eliminating duplicate GTM events, validating Consent Mode v2, and end-to-end checkout testing before scaling ad spend.",
+        syn2_title: "Reporting & Data Structuring Discipline",
+        syn2_desc: "Experience as a Working Student at Bosch Romania (Jucu) built a strong foundation in structured reporting, data tables, and operational KPI tracking—applied today in Looker Studio, Excel, and BigQuery PPC reporting.",
+        syn3_title: "Governance & PPC Account Management",
+        syn3_desc: "Serving as PPC Account Manager in strictly regulated banking environments (Banca Transilvania) and managing US real estate campaigns (Yardi US Apartments) ensures structured briefs, agency coordination, and tight account governance.",
+        blueprint_title: "Data & Tracking Pipeline Inspector (Select a node for QA & payload details)",
+        sec3_title: "Technical Implementations & Granular Workflows",
+        filter_all: "All (4)",
+        filter_enterprise: "Feeds & Affiliate",
+        filter_paid: "Account Governance",
+        filter_tracking: "Tracking & Attribution",
+        filter_serverside: "Server-Side & Refunds",
+        sec4_title: "Professional Experience, Certifications & Education",
+        role1_title: "PPC Specialist | Performance Marketing",
+        role1_period: "Nov 2025 / Present",
+        role2_title: "Freelance Paid Media & Tracking Consultant (Non-Competing Verticals)",
+        role2_period: "2024 / Present (Selective Consulting)",
+        role3_title: "PPC Account Manager & Online Marketing Specialist (Bank Officer)",
+        role3_period: "Aug 2024 / Sep 2025",
+        role4_title: "PPC Specialist (formerly PPC Specialist Intern)",
+        role4_period: "Jul 2023 / Aug 2024",
+        role5_title: "Working Student: Reporting & Operational Support",
+        role5_period: "Nov 2022 / Jun 2023",
+        role6_title: "Sr. QA Tester (PTW Romania) & QA Tester (Amber)",
+        role6_period: "Jul 2021 / Oct 2022",
+        btn_show_foundation: "+ View operational & QA foundation: Bosch Romania, PTW Romania, Amber (2021 / 2023)",
+        btn_hide_foundation: "- Hide operational & QA foundation (2021 / 2023)",
+        edu_label: "EDUCATION & POSTGRADUATE STUDIES",
+        edu1_title: "Postgraduate Program: Digital Marketing & E-Commerce",
+        edu2_title: "Bachelor's Degree: Communication, Public Relations & Advertising",
+        cert_label: "OFFICIAL CERTIFICATIONS & ACCREDITATIONS (GOOGLE / SKILLSHOP)",
+        sec5_title: "Platform Ecosystem, Tracking & Automation",
+        platforms_logo_label: "DAILY PLATFORMS & TOOLS (CLICK TO VISIT OFFICIAL HOMEPAGE)",
+        stack1_title: "01 // Paid Acquisition & Retail Media",
+        stack2_title: "02 // Tracking, Server-Side & Privacy",
+        stack3_title: "03 // Feed Management, CRO & Affiliate",
+        stack4_title: "04 // Data Analysis, SQL & Reporting"
+      }
+    };
+
+    // --- CLIENT PROJECTS DATA (REAL SNAPSHOTS & IMPLEMENTATION TABLES — NO FAKE MONTHLY CURVES) ---
+    const clientTrajectories = {
+      'retail-fashion': {
+        badge: { ro: "PROIECT A | L'INCONTRO (LINCONTRO.RO • HORECA)", en: "PROJECT A | L'INCONTRO (LINCONTRO.RO • HORECA)" },
+        title: {
+          ro: "229 Comenzi Online & 3.26x ROAS (Vârf 4.52x / €6.73 CPA) în Meta Ads",
+          en: "229 Online Orders & 3.26x ROAS (4.52x / €6.73 CPA Peak) in Meta Ads"
+        },
+        desc: {
+          ro: "Date verificate Aug–Nov 2026 (€2,246.17 buget, 627,522 afișări, 229 comenzi la €9.81 CPA cumulat). Pe faza orientată pe vânzări (Aug–Oct), contul a livrat 214 comenzi la €9.22 CPA și 3.26x ROAS, atingând în octombrie 3.49x general și 4.52x ROAS (€6.73 CPA) pe campania Advantage+.",
+          en: "Verified Aug–Nov 2026 data (€2,246.17 spend, 627,522 impressions, 229 orders at €9.81 cumulative CPA). During the Aug–Oct sales phase, the account generated 214 orders at €9.22 CPA and 3.26x ROAS, peaking in October at 3.49x overall and 4.52x ROAS (€6.73 CPA) on Advantage+."
+        },
+        stat1Label: { ro: "ROAS Faza Sales", en: "Sales Phase ROAS" },
+        stat1Val: "3.26x (4.52x Peak)",
+        stat2Label: { ro: "Comenzi Cumulate", en: "Cumulative Orders" },
+        stat2Val: "229 (€9.81 CPA)",
+        stat3Label: { ro: "Buget Total (4L)", en: "Total Spend (4M)" },
+        stat3Val: "€2,246.17",
+        auditRows: [
+          {
+            step: "01. Septembrie 2026",
+            before: { ro: "Retargeting îngust scump (€14.92/comandă) & CTR 0.95%", en: "Expensive narrow retargeting (€14.92/order) & 0.95% CTR" },
+            after: { ro: "Unghi Preparate Asiatice (38 comenzi @ 3.77x ROAS, €8.03 CPA), CTR dublat la 1.89%", en: "Asian Cuisine angle (38 orders @ 3.77x ROAS, €8.03 CPA), CTR doubled to 1.89%" }
+          },
+          {
+            step: "02. Octombrie 2026",
+            before: { ro: "CPC mediu €0.21 în septembrie, audiență locală limitată", en: "€0.21 avg CPC in September, limited local audience pool" },
+            after: { ro: "Sinergie Traffic (<€0.03/vizită) + Advantage+: CPC €0.11 (-48.6%), 70 comenzi @ 4.52x ROAS (€6.73 CPA)", en: "Traffic (<€0.03/visit) + Advantage+ synergy: €0.11 CPC (-48.6%), 70 orders @ 4.52x ROAS (€6.73 CPA)" }
+          },
+          {
+            step: "03. Noiembrie 2026",
+            before: { ro: "Tranziție solicitată la buget redus (10 €/zi, €273.74 total)", en: "Client-requested shift to low budget (€10/day, €273.74 total)" },
+            after: { ro: "812 interacțiuni (€0.34/eng.) & 15 comenzi (CPA €18.25 vs. €6.73–€8.76 pe optimizare Purchase)", en: "812 post engagements (€0.34/eng.) & 15 orders (€18.25 CPA vs. €6.73–€8.76 on Purchase optimization)" }
+          }
+        ]
+      },
+      'home-living': {
+        badge: { ro: "PROIECT B | BUYINROMANIA (INTERNATIONAL REAL ESTATE)", en: "PROJECT B | BUYINROMANIA (INTERNATIONAL REAL ESTATE)" },
+        title: {
+          ro: "120 Lead-uri Investiții Imobiliare la 49.06 RON CPL Mediu (Meta Lead Gen)",
+          en: "120 Real Estate Investment Leads at 49.06 RON Avg CPL (Meta Lead Gen)"
+        },
+        desc: {
+          ro: "Date verificate din cele 3 luni raportate (Iul, Oct, Nov 2026 — colaborare prin NETKYU): 5,887.08 RON buget, 298,258 afișări și 120 lead-uri internaționale (Liban & diaspora) pentru achiziții imobiliare în București.",
+          en: "Verified data across the 3 reported months (Jul, Oct, Nov 2026 — via NETKYU): 5,887.08 RON spend, 298,258 impressions, and 120 international investor leads (Lebanon & diaspora) for Bucharest real estate."
+        },
+        stat1Label: { ro: "CPL Mediu (3L)", en: "Avg CPL (3M)" },
+        stat1Val: "49.06 RON",
+        stat2Label: { ro: "Lead-uri Verificate", en: "Verified Leads" },
+        stat2Val: "120 Leads",
+        stat3Label: { ro: "Buget Cumulat", en: "Cumulative Spend" },
+        stat3Val: "5,887.08 RON",
+        auditRows: [
+          {
+            step: "01. Iulie 2026",
+            before: { ro: "Lansare funnel video trust-first & Instant Forms", en: "Launch of trust-first video funnel & Instant Forms" },
+            after: { ro: "55 lead-uri la 34.85 RON CPL (1,916.79 RON buget, 169,158 afișări, CTR 1.62%)", en: "55 leads at 34.85 RON CPL (1,916.79 RON spend, 169,158 impressions, 1.62% CTR)" }
+          },
+          {
+            step: "02. Octombrie 2026",
+            before: { ro: "Ad fatigue pe ad set-ul vechi (19 leads la 87.31 RON CPL)", en: "Ad fatigue on legacy ad set (19 leads at 87.31 RON CPL)" },
+            after: { ro: "Duplicare & restructurare ad set nou: 15 lead-uri la 29.19 RON CPL (34 total @ 61.67 RON)", en: "New duplicated ad set structure: 15 leads at 29.19 RON CPL (34 total @ 61.67 RON)" }
+          },
+          {
+            step: "03. Noiembrie & CRM",
+            before: { ro: "Inflație licitație Q4 (+29.98% CPM la 35.62 RON) & risc geopolitic", en: "Q4 auction inflation (+29.98% CPM to 35.62 RON) & geopolitical risk" },
+            after: { ro: "31 lead-uri @ 60.43 RON CPL (-2.01% MoM) + audiențe CRM 300 zile & protecție buget", en: "31 leads @ 60.43 RON CPL (-2.01% MoM) + 300-day CRM audiences & budget safeguards" }
+          }
+        ]
+      },
+      'b2b-services': {
+        badge: { ro: "PROIECT C | DUALHOME.RO (HOME & DECO • SHOPIFY)", en: "PROJECT C | DUALHOME.RO (HOME & DECO • SHOPIFY)" },
+        title: {
+          ro: "777 Comenzi (302.440 RON Vânzări) & 3.75x ROAS în Q4 (Oct–Dec 2026)",
+          en: "777 Orders (302,440 RON Revenue) & 3.75x ROAS in Q4 (Oct–Dec 2026)"
+        },
+        desc: {
+          ro: "Date verificate Oct–Nov 2026 + restructurare Decembrie: 80.668 RON buget total (Google Ads + Meta Ads), 777 comenzi în platforme (3.75x ROAS) și 451 comenzi directe confirmate în GA4 (+10,7% MoM în noiembrie) pe un catalog Shopify de ~7.670 SKU-uri.",
+          en: "Verified Oct–Nov 2026 data + December restructuring: 80,668 RON total spend (Google Ads + Meta Ads), 777 platform orders (3.75x ROAS), and 451 direct GA4-confirmed orders (+10.7% MoM in Nov) across a ~7,670-SKU Shopify catalog."
+        },
+        stat1Label: { ro: "ROAS Blended", en: "Blended ROAS" },
+        stat1Val: "3.75x (3.92x GAds)",
+        stat2Label: { ro: "Comenzi / GA4", en: "Orders / GA4" },
+        stat2Val: "777 (451 GA4)",
+        stat3Label: { ro: "Vânzări Q4", en: "Q4 Revenue" },
+        stat3Val: "302,440 RON",
+        auditRows: [
+          {
+            step: "01. Google Ads Q4",
+            before: { ro: "Buget dispersat pe categorii lente & CPA 109 RON în octombrie", en: "Budget spread across slow categories & 109 RON CPA in October" },
+            after: { ro: "Scalare Top Bestsellers (151 comenzi @ 50.015 RON), CPA redus cu -13,7% (94 RON) & +21,7% comenzi directe GA4", en: "Scaled Top Bestsellers (151 orders @ 50,015 RON), CPA reduced -13.7% (94 RON) & +21.7% direct GA4 orders" }
+          },
+          {
+            step: "02. Meta Ads DPA",
+            before: { ro: "Campanii statice vechi cu randament slab (8.576 RON în octombrie)", en: "Legacy static campaigns with weak return (8,576 RON in October)" },
+            after: { ro: "Consolidare pe Catalog cu Rame Personalizate (85 comenzi @ 4,27x ROAS) & Remarketing (4,06x ROAS)", en: "Consolidated into Custom-Frame Catalog DPA (85 orders @ 4.27x ROAS) & Remarketing (4.06x ROAS)" }
+          },
+          {
+            step: "03. Feed & Decembrie",
+            before: { ro: "Dubluri internaționale (EUR) în GMC & căutări irelevante", en: "International (EUR) feed duplicates in GMC & irrelevant search queries" },
+            after: { ro: "Catalog curat (~7.670 SKU RO), 772 negative keywords, Brand Protect (31,21x ROAS) & Brazi Crăciun (16,57x ROAS)", en: "Clean catalog (~7,670 RO SKUs), 772 negative keywords, Brand Protect (31.21x ROAS) & Christmas Trees (16.57x ROAS)" }
+          }
+        ]
+      },
+      'fmcg-d2c': {
+        badge: { ro: "PROIECT D | SUNDAY BITES (SUNDAYBITES.RO • Q3–Q4 2026)", en: "PROJECT D | SUNDAY BITES (SUNDAYBITES.RO • Q3–Q4 2026)" },
+        title: {
+          ro: "Migrare Tracking wetracked.io → GTM Centralizat, Feed-uri & Infrastructură Q4",
+          en: "Tracking Migration wetracked.io → Centralized GTM, Feeds & Q4 Infrastructure"
+        },
+        desc: {
+          ro: "Consolidarea infrastructurii de tracking și achiziție plătită (WooCommerce, GTM, GA4, Google Ads, Meta Ads, TikTok Ads, Woo Product Feed Pro, CookieScript CMP) pentru vârfurile de sezon Q4 (Black Friday & Crăciun), urmată de livrarea unui pachet complet de offboarding tehnic în decembrie 2026.",
+          en: "Consolidated paid acquisition and tracking infrastructure (WooCommerce, GTM, GA4, Google Ads, Meta Ads, TikTok Ads, Woo Product Feed Pro, CookieScript CMP) for Q4 seasonal peaks (Black Friday & Christmas), followed by a full technical handover package in December 2026."
+        },
+        stat1Label: { ro: "Migrare", en: "Migration" },
+        stat1Val: "wetracked → GTM",
+        stat2Label: { ro: "Canale & Feed", en: "Channels & Feed" },
+        stat2Val: "GAds/Meta/TikTok",
+        stat3Label: { ro: "Perioadă", en: "Period" },
+        stat3Val: "Q3 – Q4 2026",
+        auditRows: [
+          {
+            step: "01. Tracking & GTM",
+            before: { ro: "Dependență de wetracked.io & plugin-uri WooCommerce fragmentate", en: "Reliance on wetracked.io & fragmented WooCommerce plugins" },
+            after: { ro: "GTM centralizat (view_item, add_to_cart, begin_checkout, purchase) → GA4, Meta, Google & TikTok", en: "Centralized GTM (view_item, add_to_cart, begin_checkout, purchase) → GA4, Meta, Google & TikTok" }
+          },
+          {
+            step: "02. Privacy & CMP",
+            before: { ro: "Fără integrare strictă CMP înaintea declanșării tag-urilor", en: "No strict CMP gating prior to tag firing" },
+            after: { ro: "Integrare CookieScript + Consent Mode v2 & eliminarea costurilor recurente wetracked.io", en: "CookieScript + Consent Mode v2 integration & eliminated recurring wetracked.io costs" }
+          },
+          {
+            step: "03. Feeds & Q4 Ads",
+            before: { ro: "Erori sincronizare atribute catalog (titluri, promoții, stoc)", en: "Catalog attribute sync errors (titles, sale prices, stock)" },
+            after: { ro: "Feed curățat în Woo Product Feed Pro (GMC & Meta) + structură full-funnel Q4 (BF & Crăciun)", en: "Clean Woo Product Feed Pro setup (GMC & Meta) + Q4 full-funnel structure (BF & Christmas)" }
+          },
+          {
+            step: "04. Handover Dec 2026",
+            before: { ro: "Tranziție client către strategie organică / boost-uri interne", en: "Client pivot to organic/community & internal boosts" },
+            after: { ro: "Livrare documentație completă de offboarding tehnic și audit de tranziție pentru protejarea datelor", en: "Delivered complete technical offboarding documentation & transition audit to protect data integrity" }
+          }
+        ]
+      },
+      'smart-home': {
+        badge: { ro: "PROIECT E | TOATE SMART (SMART HOME E-COMMERCE • IUN–IUL 2026)", en: "PROJECT E | TOATE SMART (SMART HOME E-COMMERCE • JUN–JUL 2026)" },
+        title: {
+          ro: "+101% Venituri Meta Ads (4.69x ROAS), Segmentare PMax & Generator Rapoarte CSV",
+          en: "+101% Meta Ads Revenue (4.69x ROAS), PMax Segmentation & CSV Report Builder"
+        },
+        desc: {
+          ro: "Restructurarea conturilor Google Ads și Meta Ads pentru un magazin online smart home, reconcilierea atribuirii GA4 vs. platforme și dezvoltarea unui tool intern (HTML/JS) cu parsare CSV pentru raportarea cross-channel.",
+          en: "Restructured Google Ads and Meta Ads accounts for a smart home online store, reconciled GA4 vs. ad platform attribution, and built a local HTML/JS CSV parser tool for cross-channel executive reporting."
+        },
+        stat1Label: { ro: "Meta ROAS (Iul)", en: "Meta ROAS (Jul)" },
+        stat1Val: "4.69x (+94%)",
+        stat2Label: { ro: "Meta Rev / CPA", en: "Meta Rev / CPA" },
+        stat2Val: "+101% / -22%",
+        stat3Label: { ro: "GA4 Google CPC", en: "GA4 Google CPC" },
+        stat3Val: "+28% Sesiuni",
+        auditRows: [
+          {
+            step: "01. Meta Ads (Iul vs Iun)",
+            before: { ro: "7.138 RON venituri, ROAS 2.42, CPA 328 RON, AOV 793 RON", en: "7,138 RON revenue, 2.42 ROAS, 328 RON CPA, 793 RON AOV" },
+            after: { ro: "14.366 RON venituri (+101%), ROAS 4.69 (+94%), CPA 255 RON (-22%), AOV 1.197 RON (buget +4%)", en: "14,366 RON revenue (+101%), 4.69 ROAS (+94%), 255 RON CPA (-22%), 1,197 RON AOV (+4% spend)" }
+          },
+          {
+            step: "02. Google Ads Structură",
+            before: { ro: "Structură agregată & campanii Search neperformante (ex. Robot Tuns Iarba)", en: "Aggregated structure & underperforming Search campaigns (e.g. Lawn Mower Robot)" },
+            after: { ro: "Segmentare PMax Capace WC (13.08x ROAS), Brand Protect (197.42x ROAS) & +28% sesiuni GA4 (1.728 vs 1.353)", en: "Segmented PMax Toilet Seats (13.08x ROAS), Brand Protect (197.42x ROAS) & +28% GA4 sessions (1,728 vs 1,353)" }
+          },
+          {
+            step: "03. Reconciliere GA4",
+            before: { ro: "Confuzie între atribuirea platformelor și datele last-click GA4", en: "Discrepancy between ad platform attribution and GA4 last-click data" },
+            after: { ro: "Poziționare cross-channel documentată: Meta ca motor de cerere & Google Ads ca captare intenție", en: "Documented cross-channel attribution framework: Meta as demand driver & Google Ads as intent capture" }
+          },
+          {
+            step: "04. Tool Raportare CSV",
+            before: { ro: "Agregare manuală lentă a exporturilor Google Ads, Meta & GA4", en: "Slow manual aggregation of Google Ads, Meta & GA4 exports" },
+            after: { ro: "Generator intern HTML/JS cu parsare CSV, editare directă și export PDF branduit pentru stakeholderi", en: "Built local HTML/JS CSV parser with inline editing and branded PDF export for stakeholders" }
+          }
+        ]
+      }
+    };
+
+    // --- CERTIFICATIONS DATA ---
+    const certificationsData = [
+      {
+        ro: "Google Digital Garage : Fundamentals of Digital Marketing (Certificare Oficială)",
+        en: "Google Digital Garage : Fundamentals of Digital Marketing (Official Certification)"
+      },
+      {
+        ro: "Google Ads Search Certification (Google Skillshop)",
+        en: "Google Ads Search Certification (Google Skillshop)"
+      },
+      {
+        ro: "Google Ads Display & Shopping / AI-Powered Performance Ads (Google Skillshop)",
+        en: "Google Ads Display & Shopping / AI-Powered Performance Ads (Google Skillshop)"
+      },
+      {
+        ro: "Google Ads Measurement & Google Analytics 4 (GA4) Certification (Google Skillshop)",
+        en: "Google Ads Measurement & Google Analytics 4 (GA4) Certification (Google Skillshop)"
+      },
+      {
+        ro: "Marketing Digital & E-Commerce : Program Postuniversitar (Universitatea Româno-Americană)",
+        en: "Digital Marketing & E-Commerce : Postgraduate Program (Romanian-American University)"
+      }
+    ];
+
+    // --- BLUEPRINT NODES DATA (GTM / GA4 / SERVER-SIDE INSPECTOR) ---
+    const blueprintNodesData = [
+      {
+        tag: {
+          ro: "NOD 01 // GOOGLE CONSENT MODE V2 & CMP QA",
+          en: "NODE 01 // GOOGLE CONSENT MODE V2 & CMP QA"
+        },
+        title: {
+          ro: "Validare semnale ad_user_data & ad_personalization înainte de declanșarea tag-urilor",
+          en: "Validating ad_user_data & ad_personalization signals before firing marketing tags"
+        },
+        desc: {
+          ro: "Auditarea integrării CookieScript / CookieYes cu Google Tag Manager pentru a garanta că tag-urile respectă starea consimțământului, activând modelarea comportamentală în GA4 și Google Ads fără pierderi ilegale de date.",
+          en: "Auditing CookieScript / CookieYes integration with Google Tag Manager to ensure tags respect user consent states, enabling behavioral modeling in GA4 and Google Ads."
+        },
+        check: {
+          ro: "✓ Tag Assistant Consent State: Granted/Denied verified\n✓ Zero declanșări neautorizate înainte de interacțiunea CMP",
+          en: "✓ Tag Assistant Consent State: Granted/Denied verified\n✓ Zero unauthorized tag fires prior to CMP interaction"
+        },
+        codeLabel: "GTM / CONSENT MODE V2 PAYLOAD",
+        code: `gtag('consent', 'update', {
+  'ad_storage': 'granted',
+  'ad_user_data': 'granted',
+  'ad_personalization': 'granted',
+  'analytics_storage': 'granted'
+});`
+      },
+      {
+        tag: {
+          ro: "NOD 02 // DATA LAYER QA & EVENT DEDUPLICATION",
+          en: "NODE 02 // DATA LAYER QA & EVENT DEDUPLICATION"
+        },
+        title: {
+          ro: "Eliminarea dublărilor pe add_to_cart, begin_checkout & purchase cu Event ID unic",
+          en: "Eliminating duplicate add_to_cart, begin_checkout & purchase events via unique Event ID"
+        },
+        desc: {
+          ro: "Curățarea scripturilor hardcodate din temă/plugin-uri și standardizarea obiectului ecommerce din Data Layer cu transaction_id și event_id sincronizate între Pixel (browser) și CAPI (server).",
+          en: "Cleaning hardcoded theme/plugin scripts and standardizing the Data Layer ecommerce object with transaction_id and event_id synchronized across browser Pixel and server CAPI."
+        },
+        check: {
+          ro: "✓ GA4 DebugView: 1 singur eveniment purchase per transaction_id\n✓ Meta Events Manager: Deduplicare browser + server activă",
+          en: "✓ GA4 DebugView: Single purchase event per transaction_id\n✓ Meta Events Manager: Browser + server deduplication active"
+        },
+        codeLabel: "ECOMMERCE DATALAYER PUSH",
+        code: `window.dataLayer.push({
+  event: 'purchase',
+  event_id: 'ord_98412_1733841200',
+  ecommerce: {
+    transaction_id: 'ORD-98412',
+    currency: 'RON',
+    value: 349.00,
+    items: [{ item_id: 'SKU-104', quantity: 1 }]
+  }
+});`
+      },
+      {
+        tag: {
+          ro: "NOD 03 // GTM SERVER-SIDE & META CAPI",
+          en: "NODE 03 // GTM SERVER-SIDE & META CAPI"
+        },
+        title: {
+          ro: "Colectare first-party prin subdomeniu dedicat & îmbogățire parametri utilizator",
+          en: "First-party collection via custom subdomain & user parameter enrichment"
+        },
+        desc: {
+          ro: "Rutarea hit-urilor GA4 către containerul Server-Side (Stape / Google Cloud) pentru reziliență la ITP/AdBlockere și transmiterea securizată (SHA-256) către Meta Conversions API și Google Enhanced Conversions.",
+          en: "Routing GA4 hits through a Server-Side container (Stape / Google Cloud) for ITP/AdBlocker resilience and hashed (SHA-256) delivery to Meta CAPI and Google Enhanced Conversions."
+        },
+        check: {
+          ro: "✓ First-party endpoint (sgtm.domeniu.ro) status 200 OK\n✓ Event Match Quality (EMQ) îmbunătățit în Meta Events Manager",
+          en: "✓ First-party endpoint (sgtm.domain.com) status 200 OK\n✓ Improved Event Match Quality (EMQ) in Meta Events Manager"
+        },
+        codeLabel: "SERVER-SIDE TRANSPORT CONFIG",
+        code: `gtag('config', 'G-XXXXXXXXXX', {
+  'server_container_url': 'https://sgtm.domain.ro',
+  'first_party_collection': true
+});`
+      },
+      {
+        tag: {
+          ro: "NOD 04 // ATTRIBUTION HYGIENE (PAYU & LUIGI'S BOX)",
+          en: "NODE 04 // ATTRIBUTION HYGIENE (PAYU & LUIGI'S BOX)"
+        },
+        title: {
+          ro: "Excluderea procesatorilor de plăți & tracking căutări interne în GA4",
+          en: "Payment gateway referral exclusions & internal search tracking in GA4"
+        },
+        desc: {
+          ro: "Configurarea listei Unwanted Referrals în GA4 pentru procesatorii externi (PayU, Netopia, Stripe) astfel încât sesiunile să nu se rupă la plată, plus urmărirea interacțiunilor cu căutarea inteligentă (Luigi's Box).",
+          en: "Configuring GA4 Unwanted Referrals for external payment gateways (PayU, Netopia, Stripe) to prevent session breaks at checkout, plus tracking smart site search (Luigi's Box)."
+        },
+        check: {
+          ro: "✓ Zero atribuiri false pe secure.payu.ro / mobilpay.ro\n✓ Parametri view_search_results & select_item validați",
+          en: "✓ Zero false attribution to secure.payu.ro / mobilpay.ro\n✓ Validated view_search_results & select_item parameters"
+        },
+        codeLabel: "GA4 UNWANTED REFERRALS LIST",
+        code: `// Admin > Data Streams > Configure Tag Settings
+unwanted_referrals: [
+  "secure.payu.ro",
+  "merchants.payu.ro",
+  "secure.mobilpay.ro",
+  "checkout.stripe.com"
+]`
+      },
+      {
+        tag: {
+          ro: "NOD 05 // ERP & MEASUREMENT PROTOCOL REFUND SYNC",
+          en: "NODE 05 // ERP & MEASUREMENT PROTOCOL REFUND SYNC"
+        },
+        title: {
+          ro: "Sincronizarea retururilor și anulărilor în GA4 prin Measurement Protocol",
+          en: "Syncing order returns and cancellations into GA4 via Measurement Protocol"
+        },
+        desc: {
+          ro: "Transmiterea evenimentului oficial refund către GA4 pe baza transaction_id atunci când o comandă este anulată sau returnată în backend/ERP, pentru a evalua venitul net real pe fiecare campanie.",
+          en: "Dispatching official GA4 refund events matched by transaction_id whenever an order is canceled or returned in backend/ERP, enabling accurate net revenue evaluation per campaign."
+        },
+        check: {
+          ro: "✓ Reconciliere transaction_id între ERP și GA4 Monetization\n✓ Raportare netă (Gross Revenue minus Refunds)",
+          en: "✓ transaction_id reconciliation between ERP and GA4 Monetization\n✓ Net revenue reporting (Gross Revenue minus Refunds)"
+        },
+        codeLabel: "GA4 MEASUREMENT PROTOCOL (REFUND)",
+        code: `POST /mp/collect?measurement_id=G-XXXX&api_secret=SECRET
+{
+  "client_id": "14829104.1733841000",
+  "events": [{
+    "name": "refund",
+    "params": {
+      "transaction_id": "ORD-98412",
+      "currency": "RON",
+      "value": 349.00
+    }
+  }]
+}`
+      }
+    ];
+
+    // --- GRANULAR TECHNICAL SCENARIOS (SECTION 03) ---
+    const achievementsData = [
+      {
+        id: "01",
+        category: "enterprise",
+        badge: {
+          ro: "FEEDS, STOCURI & AFILIERE • FARMEC S.A. & E-COMMERCE",
+          en: "FEEDS, INVENTORY & AFFILIATE • FARMEC S.A. & E-COMMERCE"
+        },
+        title: {
+          ro: "Sincronizare stocuri în timp real (Channable / GMC) & guvernanță 2Performant / eMAG Ads",
+          en: "Real-time inventory sync (Channable / GMC) & 2Performant / eMAG Ads governance"
+        },
+        summary: {
+          ro: "Prevenirea consumului de buget pe produse epuizate și alinierea catalogului promoțional între Google Shopping, Meta Catalog, eMAG Ads și rețeaua de afiliere.",
+          en: "Preventing ad spend waste on out-of-stock SKUs and aligning promotional catalogs across Google Shopping, Meta Catalog, eMAG Ads, and affiliate networks."
+        },
+        challenge: {
+          ro: "În perioadele de vârf (Black Friday, campanii sezoniere), variațiile rapide de stoc și preț pot genera respingeri în Merchant Center sau click-uri pe produse indisponibile.",
+          en: "During peak periods (Black Friday, seasonal promos), rapid stock and price changes can trigger Merchant Center disapprovals or clicks on unavailable products."
+        },
+        execution: {
+          ro: "Configurare reguli automate în Channable (excludere stoc 0, etichete custom ProductHero pe marjă/viteză), actualizare feed-uri locale GMC și auditarea comisioanelor și regulilor de atribuire în 2Performant.",
+          en: "Configured automated rules in Channable (zero-stock exclusion, ProductHero custom labels by margin/velocity), updated local GMC feeds, and audited commission rules in 2Performant."
+        },
+        impact: {
+          ro: "Catalog sincronizat fără erori critice de preț/stoc în peak season, segmentare clară pe categorii hero și aliniere între canalele PPC și afiliere.",
+          en: "Synchronized catalog with zero critical price/stock disapprovals during peak season, clear hero-category segmentation, and alignment between PPC and affiliate channels."
+        }
+      },
+      {
+        id: "02",
+        category: "paid",
+        badge: {
+          ro: "ACCOUNT GOVERNANCE • BANCA TRANSILVANIA & YARDI US",
+          en: "ACCOUNT GOVERNANCE • BANCA TRANSILVANIA & YARDI US"
+        },
+        title: {
+          ro: "Guvernanță campanii multi-canal, brief-uri structurate & coordonare agenții",
+          en: "Multi-channel campaign governance, structured briefs & agency coordination"
+        },
+        summary: {
+          ro: "Operarea și monitorizarea campaniilor PPC în medii bancare reglementate și pe piețe competitive din SUA (US Apartments), cu accent pe acuratețea mesajelor și controlul bugetelor.",
+          en: "Operating and monitoring PPC campaigns in regulated banking environments and competitive US real estate markets (US Apartments), focusing on compliance and budget control."
+        },
+        challenge: {
+          ro: "Necesitatea respectării stricte a normelor de conformitate financiară (Banca Transilvania) și a bugetelor granulare pe proprietăți și locații geografice (Yardi US).",
+          en: "Strict financial compliance requirements (Banca Transilvania) and granular property-level and geo-targeted budget management (Yardi US)."
+        },
+        execution: {
+          ro: "Redactarea brief-urilor de campanie, standardizarea nomenclaturii UTM, verificarea setărilor de targetare/conversii înainte de lansare și monitorizarea pacing-ului zilnic.",
+          en: "Drafted structured campaign briefs, standardized UTM taxonomy, audited targeting/conversion setups prior to launch, and monitored daily budget pacing."
+        },
+        impact: {
+          ro: "Lansări fără erori de conformitate sau tracking, raportare unitară între echipele interne și agenții și control predictibil al bugetelor.",
+          en: "Zero-error campaign launches regarding compliance and tracking, unified reporting between internal teams and agencies, and predictable budget pacing."
+        }
+      },
+      {
+        id: "03",
+        category: "tracking",
+        badge: {
+          ro: "TRACKING & ATTRIBUTION • GTM, GA4 & CONSENT MODE V2",
+          en: "TRACKING & ATTRIBUTION • GTM, GA4 & CONSENT MODE V2"
+        },
+        title: {
+          ro: "Migrare tracking în GTM, deduplicare evenimente & igienă atribuire (PayU / Luigi's Box)",
+          en: "GTM tracking migration, event deduplication & attribution hygiene (PayU / Luigi's Box)"
+        },
+        summary: {
+          ro: "Înlocuirea scripturilor fragmentate din CMS cu un Data Layer curat în Google Tag Manager, integrat cu Consent Mode v2 și excluderi de referral.",
+          en: "Replacing fragmented CMS scripts with a clean Google Tag Manager Data Layer integrated with Consent Mode v2 and referral exclusions."
+        },
+        challenge: {
+          ro: "Evenimentele duplicate (add_to_cart / purchase) și sesiunile întrerupte de procesatorii de plăți distorsionau semnalele trimise către algoritmii de Smart Bidding.",
+          en: "Duplicate events (add_to_cart / purchase) and sessions broken by external payment gateways distorted signals sent to Smart Bidding algorithms."
+        },
+        execution: {
+          ro: "Implementare Event ID unic pentru deduplicare, configurare CookieScript/CookieYes cu Consent Mode v2, excludere domenii PayU/Netopia în GA4 și auditare în Tag Assistant.",
+          en: "Implemented unique Event IDs for deduplication, configured CookieScript/CookieYes with Consent Mode v2, excluded PayU/Netopia domains in GA4, and audited via Tag Assistant."
+        },
+        impact: {
+          ro: "Eliminarea dublărilor de conversie în platformele de bidding, conformitate GDPR deplină (Consent Mode v2) și atribuire curată pe canalele de achiziție.",
+          en: "Eliminated duplicate conversions in bidding platforms, full GDPR compliance (Consent Mode v2), and clean attribution across acquisition channels."
+        }
+      },
+      {
+        id: "04",
+        category: "serverside",
+        badge: {
+          ro: "SERVER-SIDE & REFUNDS • MEASUREMENT PROTOCOL & BIGQUERY",
+          en: "SERVER-SIDE & REFUNDS • MEASUREMENT PROTOCOL & BIGQUERY"
+        },
+        title: {
+          ro: "GTM Server-Side, Meta CAPI & reconciliere retururi în GA4",
+          en: "GTM Server-Side, Meta CAPI & GA4 order refund reconciliation"
+        },
+        summary: {
+          ro: "Consolidarea colectării first-party și sincronizarea comenzilor anulate/returnate pentru a evalua performanța reală dincolo de raportarea brută din interfețe.",
+          en: "Strengthening first-party data collection and syncing canceled/returned orders to evaluate true performance beyond gross platform reporting."
+        },
+        challenge: {
+          ro: "Diferențele dintre conversiile brute raportate în platforme și comenzile încasate efectiv după retururi pot duce la supra-licitarea categoriilor cu rată mare de retur.",
+          en: "Gaps between gross platform-reported conversions and net fulfilled orders post-returns can lead to overbidding on high-return categories."
+        },
+        execution: {
+          ro: "Configurare container Server-Side GTM + Meta CAPI cu parametri hashed și transmiterea evenimentelor refund în GA4 via Measurement Protocol pe baza transaction_id.",
+          en: "Configured Server-Side GTM container + Meta CAPI with hashed parameters and dispatched GA4 refund events via Measurement Protocol matched by transaction_id."
+        },
+        impact: {
+          ro: "Vizibilitate clară asupra venitului net reconciliat (după retururi și anulări) și reziliență crescută a semnalelor de conversie.",
+          en: "Clear visibility into reconciled net revenue (post-returns and cancellations) and improved resilience of conversion signals."
+        }
+      }
+    ];
+
+    // --- EXPERIENCE BULLETS DATA (SECTION 04 CV) ---
+    const experienceBullets = {
+      role1: {
+        ro: [
+          "Gestionarea și optimizarea campaniilor de Performance Marketing (Google Ads, Meta Ads, TikTok Ads, eMAG Ads) pentru brandurile din portofoliul Farmec S.A. (farmec.ro, gerovital.eu), inclusiv în perioade de vârf (Black Friday & Q4).",
+          "Administrarea și optimizarea feed-urilor de produse prin Channable, Google Merchant Center și ProductHero, asigurând sincronizarea stocurilor, prețurilor și etichetelor de performanță.",
+          "Monitorizarea și guvernanța programului de afiliere în 2Performant și alinierea rapoartelor de performanță cu datele din GA4 și Looker Studio."
+        ],
+        en: [
+          "Managing and optimizing Performance Marketing campaigns (Google Ads, Meta Ads, TikTok Ads, eMAG Ads) for Farmec S.A. brands (farmec.ro, gerovital.eu), including peak retail periods (Black Friday & Q4).",
+          "Managing and optimizing product feeds via Channable, Google Merchant Center, and ProductHero, ensuring accurate stock, pricing, and performance label synchronization.",
+          "Monitoring and governing the 2Performant affiliate program and aligning performance reporting with GA4 and Looker Studio."
+        ]
+      },
+      role2: {
+        ro: [
+          "Audit, restructurare și management campanii Paid Media (Google Ads Search/PMax, Meta Ads, TikTok Ads) pentru proiecte e-commerce și lead generation din verticale neconcurente (HoReCa, Real Estate, Home & Deco, Smart Home).",
+          "Implementare și migrare tracking în Google Tag Manager (Web & Server-Side), GA4, Meta CAPI, Consent Mode v2 și optimizare feed-uri WooCommerce / Shopify.",
+          "Dezvoltarea de rapoarte executive personalizate și instrumente interne de agregare CSV (Google Ads, Meta Ads, GA4) pentru decizii rapide de alocare a bugetului."
+        ],
+        en: [
+          "Auditing, restructuring, and managing Paid Media campaigns (Google Ads Search/PMax, Meta Ads, TikTok Ads) for e-commerce and lead-gen clients in non-competing verticals (HoReCa, Real Estate, Home & Deco, Smart Home).",
+          "Implementing and migrating tracking architectures in Google Tag Manager (Web & Server-Side), GA4, Meta CAPI, Consent Mode v2, and WooCommerce/Shopify product feeds.",
+          "Building custom executive dashboards and local CSV aggregation tools (Google Ads, Meta Ads, GA4) to support data-driven budget allocation."
+        ]
+      },
+      role3: {
+        ro: [
+          "Coordonarea conturilor PPC (Google Ads, Meta Ads, TikTok Ads) și gestionarea relației operaționale cu agențiile de media și echipele interne (Marketing, Produs, Conformitate).",
+          "Redactarea brief-urilor de campanie, verificarea structurii conturilor, validarea livrabilelor creative/UTM și urmărirea calendarului de lansări pentru produsele bancare.",
+          "Monitorizarea pacing-ului de bugete, auditarea setărilor de tracking/conversii în GA4/GTM și evaluarea rapoartelor de performanță livrate de parteneri."
+        ],
+        en: [
+          "Coordinating PPC accounts (Google Ads, Meta Ads, TikTok Ads) and managing day-to-day operations with media agencies and internal teams (Marketing, Product, Compliance).",
+          "Drafting campaign briefs, auditing account structures, validating creative/UTM deliverables, and tracking launch calendars for banking products.",
+          "Monitoring budget pacing, auditing conversion tracking setups in GA4/GTM, and evaluating partner performance reports."
+        ]
+      },
+      role4: {
+        ro: [
+          "Crearea, gestionarea și optimizarea campaniilor Google Ads (Search, Display, Performance Max) pentru portofolii de proprietăți rezidențiale din SUA (Yardi US Apartments).",
+          "Optimizarea licitațiilor, cuvintelor cheie negative, extensiilor de anunțuri și targetării geografice pentru maximizarea lead-urilor calificate (tururi programate / aplicații).",
+          "Analiza indicatorilor de performanță (CPC, CTR, CPL, Impression Share) și raportarea periodică către echipele de account management din SUA."
+        ],
+        en: [
+          "Creating, managing, and optimizing Google Ads campaigns (Search, Display, Performance Max) for US multifamily residential property portfolios (Yardi US Apartments).",
+          "Optimizing bidding strategies, negative keywords, ad extensions, and geo-targeting to maximize qualified property leads (scheduled tours / applications).",
+          "Analyzing campaign KPIs (CPC, CTR, CPL, Impression Share) and delivering regular performance reports to US account management teams."
+        ]
+      },
+      role5: {
+        ro: [
+          "Întocmirea și actualizarea rapoartelor operaționale periodice în Excel / tabele structurate, urmărind acuratețea datelor și respectarea termenelor de raportare corporate.",
+          "Colaborarea cu echipele interne pentru centralizarea indicatorilor de activitate și menținerea unei documentații clare și ușor de auditat."
+        ],
+        en: [
+          "Preparing and updating recurring operational reports in Excel / structured spreadsheets, ensuring data accuracy and adherence to corporate reporting deadlines.",
+          "Collaborating with internal teams to centralize operational metrics and maintain clear, auditable documentation."
+        ]
+      },
+      role6: {
+        ro: [
+          "Executarea testelor funcționale, de regresie și exploratorii, identificarea bug-urilor critice și documentarea pașilor de reproducere în sisteme de tracking (Jira / TestRail).",
+          "Coordonarea și verificarea livrabilelor echipei de testare (în rolul de Sr. QA Tester la PTW România), rigoare aplicată direct astăzi în auditarea GTM, Data Layer și checkout e-commerce."
+        ],
+        en: [
+          "Executing functional, regression, and exploratory test suites, isolating critical defects, and documenting reproduction steps in tracking tools (Jira / TestRail).",
+          "Coordinating and reviewing QA deliverables (as Sr. QA Tester at PTW Romania), a discipline directly applied today when auditing GTM, Data Layers, and e-commerce checkouts."
+        ]
+      }
+    };
+
+    // --- OFFICIAL PLATFORMS LOGOS DATA (ALL CLICKABLE TO HOMEPAGES, ORDERED BY CATEGORY, 5 PER ROW) ---
+    const officialPlatformsData = [
+      // Rândul 1: Paid Acquisition & Retail Media
+      {
+        name: "Google Ads",
+        role: "Paid Media • Search & PMax",
+        url: "https://ads.google.com",
+        iconUrl: "https://cdn.simpleicons.org/googleads/4285F4",
+        fallbackUrl: "https://www.google.com/s2/favicons?domain=ads.google.com&sz=128"
+      },
+      {
+        name: "Meta Ads",
+        role: "Paid Media • Advantage+ & CAPI",
+        url: "https://business.facebook.com",
+        iconUrl: "https://cdn.simpleicons.org/meta/0081FB",
+        fallbackUrl: "https://www.google.com/s2/favicons?domain=business.facebook.com&sz=128"
+      },
+      {
+        name: "TikTok Ads",
+        role: "Paid Media • Social & Video",
+        url: "https://ads.tiktok.com",
+        iconUrl: "https://cdn.simpleicons.org/tiktok/000000",
+        fallbackUrl: "https://www.google.com/s2/favicons?domain=ads.tiktok.com&sz=128"
+      },
+      {
+        name: "eMAG Ads",
+        role: "Retail Media • Marketplace",
+        url: "https://marketplace.emag.ro",
+        iconUrl: "https://www.google.com/s2/favicons?domain=emag.ro&sz=128",
+        fallbackUrl: "https://www.google.com/s2/favicons?domain=emag.ro&sz=128"
+      },
+      {
+        name: "2Performant",
+        role: "Affiliate • Performance",
+        url: "https://2performant.com",
+        iconUrl: "https://www.google.com/s2/favicons?domain=2performant.com&sz=128",
+        fallbackUrl: "https://www.google.com/s2/favicons?domain=2performant.com&sz=128"
+      },
+      // Rândul 2: Tracking, Analytics, BI & Feed Management
+      {
+        name: "Google Tag Manager",
+        role: "Tracking • Web & Server-Side",
+        url: "https://tagmanager.google.com",
+        iconUrl: "https://cdn.simpleicons.org/googletagmanager/246FDB",
+        fallbackUrl: "https://www.google.com/s2/favicons?domain=tagmanager.google.com&sz=128"
+      },
+      {
+        name: "Google Analytics 4",
+        role: "Analytics • Attribution & MP",
+        url: "https://analytics.google.com",
+        iconUrl: "https://cdn.simpleicons.org/googleanalytics/E37400",
+        fallbackUrl: "https://www.google.com/s2/favicons?domain=analytics.google.com&sz=128"
+      },
+      {
+        name: "Looker Studio",
+        role: "Reporting • BI Dashboards",
+        url: "https://lookerstudio.google.com",
+        iconUrl: "https://cdn.simpleicons.org/looker/4285F4",
+        fallbackUrl: "https://www.google.com/s2/favicons?domain=lookerstudio.google.com&sz=128"
+      },
+      {
+        name: "Merchant Center",
+        role: "Feeds • Google Shopping",
+        url: "https://merchants.google.com",
+        svgIcon: `<svg viewBox="0 0 24 24" class="w-5 h-5" aria-label="Google Merchant Center Logo"><path fill="#4285F4" d="M18.5 7H16V6a4 4 0 0 0-8 0v1H5.5A1.5 1.5 0 0 0 4 8.5v11A2.5 2.5 0 0 0 6.5 22h11a2.5 2.5 0 0 0 2.5-2.5v-11A1.5 1.5 0 0 0 18.5 7zM10 6a2 2 0 1 1 4 0v1h-4V6z"/><path fill="#34A853" d="M4 13.5h16V19.5A2.5 2.5 0 0 1 17.5 22h-11A2.5 2.5 0 0 1 4 19.5v-6z"/><path fill="#FBBC05" d="M9.5 11.5h5v4h-5z"/><path fill="#EA4335" d="M12 11.5h2.5v4H12z"/><circle cx="12" cy="13.5" r="1.1" fill="#FFFFFF"/></svg>`
+      },
+      {
+        name: "Channable",
+        role: "Feeds • Inventory & Rules",
+        url: "https://www.channable.com",
+        iconUrl: "https://www.google.com/s2/favicons?domain=channable.com&sz=128",
+        fallbackUrl: "https://www.google.com/s2/favicons?domain=channable.com&sz=128"
+      }
+    ];
+
+    // --- STACK PILLS DATA ---
+    const stackData = {
+      paid: [
+        "Google Ads (Search, PMax, Shopping, Display, YouTube)",
+        "Meta Ads (Advantage+, CAPI, Catalog)",
+        "TikTok Ads",
+        "eMAG Ads (Marketplace)",
+        "Google Conversion & Brand Lift"
+      ],
+      tracking: [
+        "Google Tag Manager (Web & Server-Side)",
+        "Google Analytics 4 (GA4)",
+        "Google Consent Mode v2",
+        "Measurement Protocol (Refund Sync)",
+        "Enhanced Conversions",
+        "CookieScript / CookieYes QA"
+      ],
+      feeds: [
+        "Channable",
+        "Google Merchant Center (GMC & Local Feeds)",
+        "ProductHero",
+        "2Performant (Affiliate Governance)",
+        "Luigi's Box Attribution",
+        "A/B Testing & CRO"
+      ],
+      data: [
+        "Looker Studio",
+        "Google Tag Assistant & DebugView",
+        "Data Layer QA Auditing",
+        "Audit Conturi & Campanii PPC",
+        "Budget Pacing & Raportare Excel / Sheets"
+      ]
+    };
+
+    // --- RENDER FUNCTIONS ---
+    function renderTrajectoryChart(clientKey) {
+      const data = clientTrajectories[clientKey];
+      if (!data) return;
+
+      document.getElementById('chart-badge').textContent = data.badge[currentLang];
+      document.getElementById('chart-title').textContent = data.title[currentLang];
+      document.getElementById('chart-desc').textContent = data.desc[currentLang];
+      document.getElementById('stat1-label').textContent = data.stat1Label[currentLang];
+      document.getElementById('stat1-val').textContent = data.stat1Val;
+      document.getElementById('stat2-label').textContent = data.stat2Label[currentLang];
+      document.getElementById('stat2-val').textContent = data.stat2Val;
+      document.getElementById('stat3-label').textContent = data.stat3Label[currentLang];
+      document.getElementById('stat3-val').textContent = typeof data.stat3Val === 'object' ? data.stat3Val[currentLang] : data.stat3Val;
+
+      const captionEl = document.getElementById('svg-chart-caption');
+      const trendEl = document.getElementById('svg-chart-trend');
+
+      captionEl.textContent = currentLang === 'ro' ? 'FIȘĂ EXECUȚIE (STARE INIȚIALĂ → CE AM IMPLEMENTAT)' : 'EXECUTION LOG (INITIAL STATE → IMPLEMENTED FIX)';
+      trendEl.textContent = `✓ ${data.stat1Val}`;
+
+      const colStep = currentLang === 'ro' ? 'ZONĂ' : 'AREA';
+      const colBefore = currentLang === 'ro' ? 'STARE INIȚIALĂ' : 'INITIAL STATE';
+      const colAfter = currentLang === 'ro' ? 'CE AM IMPLEMENTAT / REZULTAT' : 'IMPLEMENTED / OUTCOME';
+
+      document.getElementById('trajectory-svg-container').innerHTML = `
+        <div class="w-full border border-swissInk bg-white text-xs font-mono divide-y divide-swissRule">
+          <div class="grid grid-cols-12 bg-swissInk text-white px-3 py-2 text-[10px] font-bold uppercase tracking-wider">
+            <div class="col-span-3">${colStep}</div>
+            <div class="col-span-4 text-swissRule">${colBefore}</div>
+            <div class="col-span-5 text-emerald-300">${colAfter}</div>
+          </div>
+          ${data.auditRows.map(r => `
+            <div class="grid grid-cols-12 px-3 py-3 items-center gap-2">
+              <div class="col-span-3 font-bold text-swissInk">${r.step}</div>
+              <div class="col-span-4 text-[11px] text-swissRed line-through opacity-80">${r.before[currentLang]}</div>
+              <div class="col-span-5 text-[11px] text-swissGreen font-semibold">✓ ${r.after[currentLang]}</div>
+            </div>
+          `).join('')}
+        </div>
+      `;
+    }
+
+    function selectClient(key) {
+      currentClientKey = key;
+      document.querySelectorAll('.client-tab').forEach(btn => {
+        btn.classList.remove('bg-swissInk', 'text-white');
+        btn.classList.add('bg-white', 'text-swissInk');
+      });
+      const activeBtn = document.getElementById(`tab-${key}`);
+      if (activeBtn) {
+        activeBtn.classList.remove('bg-white', 'text-swissInk');
+        activeBtn.classList.add('bg-swissInk', 'text-white');
+      }
+      renderTrajectoryChart(key);
+    }
+
+    function selectBlueprintNode(index) {
+      currentBpNode = index;
+      const node = blueprintNodesData[index];
+      if (!node) return;
+
+      document.querySelectorAll('.bp-node').forEach((btn, idx) => {
+        if (idx === index) {
+          btn.classList.remove('bg-white', 'text-swissInk');
+          btn.classList.add('bg-swissInk', 'text-white');
+        } else {
+          btn.classList.remove('bg-swissInk', 'text-white');
+          btn.classList.add('bg-white', 'text-swissInk');
+        }
+      });
+
+      document.getElementById('bp-detail-tag').textContent = node.tag[currentLang];
+      document.getElementById('bp-detail-title').textContent = node.title[currentLang];
+      document.getElementById('bp-detail-desc').textContent = node.desc[currentLang];
+      document.getElementById('bp-detail-check').innerHTML = node.check[currentLang].replace(/\n/g, '<br>');
+      document.getElementById('bp-code-label').textContent = node.codeLabel;
+      document.getElementById('bp-detail-code').textContent = node.code;
+    }
+
+    function renderAchievements() {
+      const container = document.getElementById('achievements-list');
+      const filtered = currentFilter === 'all'
+        ? achievementsData
+        : achievementsData.filter(item => item.category === currentFilter);
+
+      const labels = {
+        challenge: currentLang === 'ro' ? '01. CONTEXT & PROBLEMĂ' : '01. CONTEXT & PROBLEM',
+        execution: currentLang === 'ro' ? '02. IMPLEMENTARE' : '02. EXECUTION',
+        impact: currentLang === 'ro' ? '03. REZULTAT TEHNIC' : '03. TECHNICAL OUTCOME'
+      };
+
+      container.innerHTML = filtered.map(item => `
+        <article class="swiss-panel swiss-panel-interactive p-6 sm:p-7 space-y-5 print-reset-card">
+          <div class="space-y-2 pb-4 border-b border-swissRule">
+            <div class="flex items-center gap-2.5">
+              <span class="px-2 py-0.5 bg-swissInk text-white font-mono text-xs font-bold shrink-0">
+                FLOW #${item.id}
+              </span>
+              <span class="text-[11px] font-mono font-bold text-swissRed uppercase tracking-widest">
+                ${item.badge[currentLang]}
+              </span>
+            </div>
+            <h3 class="text-lg sm:text-xl font-extrabold text-swissInk leading-snug">
+              ${item.title[currentLang]}
+            </h3>
+          </div>
+
+          <p class="text-sm text-swissMuted leading-relaxed">
+            ${item.summary[currentLang]}
+          </p>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 border border-swissRule bg-swissPaper divide-y md:divide-y-0 md:divide-x divide-swissRule text-xs">
+            <div class="p-4">
+              <span class="font-mono font-bold text-swissInk block mb-1.5 uppercase tracking-wider">${labels.challenge}</span>
+              <span class="text-swissMuted leading-relaxed">${item.challenge[currentLang]}</span>
+            </div>
+            <div class="p-4">
+              <span class="font-mono font-bold text-swissRed block mb-1.5 uppercase tracking-wider">${labels.execution}</span>
+              <span class="text-swissMuted leading-relaxed">${item.execution[currentLang]}</span>
+            </div>
+            <div class="p-4 bg-white">
+              <span class="font-mono font-bold text-swissGreen block mb-1.5 uppercase tracking-wider">${labels.impact}</span>
+              <span class="text-swissInk font-medium leading-relaxed">${item.impact[currentLang]}</span>
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function filterAchievements(cat) {
+      currentFilter = cat;
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.classList.remove('bg-swissInk', 'text-white', 'font-bold');
+        btn.classList.add('bg-white', 'border', 'border-swissRule', 'text-swissInk');
+      });
+      const active = document.getElementById(`filter-${cat}`);
+      if (active) {
+        active.classList.remove('bg-white', 'border', 'border-swissRule', 'text-swissInk');
+        active.classList.add('bg-swissInk', 'text-white', 'font-bold');
+      }
+      renderAchievements();
+    }
+
+    function renderExperienceAndCerts() {
+      ['role1', 'role2', 'role3', 'role4', 'role5', 'role6'].forEach(roleKey => {
+        const ul = document.getElementById(`${roleKey}-bullets`);
+        if (ul && experienceBullets[roleKey]) {
+          ul.innerHTML = experienceBullets[roleKey][currentLang].map(b => `
+            <li class="flex items-start gap-2.5">
+              <span class="text-swissRed font-mono font-bold mt-0.5">▪</span>
+              <span>${b}</span>
+            </li>
+          `).join('');
+        }
+      });
+
+      const certList = document.getElementById('certifications-list');
+      if (certList) {
+        certList.innerHTML = certificationsData.map(c => `
+          <li class="flex items-start gap-2.5">
+            <span class="text-swissGreen font-mono font-bold mt-0.5">✓</span>
+            <span class="text-swissInk font-medium">${c[currentLang]}</span>
+          </li>
+        `).join('');
+      }
+    }
+
+    function renderStack() {
+      const platformsContainer = document.getElementById('official-platforms-grid');
+      if (platformsContainer) {
+        platformsContainer.innerHTML = officialPlatformsData.map(p => `
+          <a href="${p.url}" target="_blank" rel="noopener noreferrer" title="Vizitează ${p.name}" class="bg-swissPaper border border-swissRule hover:border-swissInk hover:bg-white transition-colors p-2.5 flex items-center gap-2.5 group">
+            <div class="w-8 h-8 bg-white border border-swissRule flex items-center justify-center p-1.5 shrink-0">
+              ${p.svgIcon ? p.svgIcon : `<img src="${p.iconUrl}" alt="${p.name} Logo" class="w-5 h-5 object-contain" onerror="this.src='${p.fallbackUrl}'">`}
+            </div>
+            <div class="min-w-0">
+              <div class="text-xs font-mono font-bold text-swissInk group-hover:text-swissRed transition-colors truncate">${p.name}</div>
+              <div class="text-[10px] font-mono text-swissMuted truncate">${p.role}</div>
+            </div>
+          </a>
+        `).join('');
+      }
+
+      const renderPills = (id, items) => {
+        const el = document.getElementById(id);
+        if (el) {
+          el.innerHTML = items.map(t => `
+            <span class="px-2.5 py-1 bg-swissPaper border border-swissRule text-xs font-mono font-medium text-swissInk">
+              ${t}
+            </span>
+          `).join('');
+        }
+      };
+
+      renderPills('stack-paid', stackData.paid);
+      renderPills('stack-tracking', stackData.tracking);
+      renderPills('stack-feeds', stackData.feeds);
+      renderPills('stack-data', stackData.data);
+    }
+
+    function toggleFoundationRoles() {
+      const container = document.getElementById('foundation-roles');
+      const label = document.getElementById('toggle-foundation-text');
+      const isHidden = container.classList.contains('hidden');
+      if (isHidden) {
+        container.classList.remove('hidden');
+        label.textContent = uiStrings[currentLang].btn_hide_foundation;
+      } else {
+        container.classList.add('hidden');
+        label.textContent = uiStrings[currentLang].btn_show_foundation;
+      }
+    }
+
+    function setLanguage(lang) {
+      currentLang = lang;
+      const btnRo = document.getElementById('btn-lang-ro');
+      const btnEn = document.getElementById('btn-lang-en');
+
+      if (lang === 'ro') {
+        btnRo.classList.add('bg-swissInk', 'text-white', 'font-bold');
+        btnRo.classList.remove('text-swissInk');
+        btnEn.classList.remove('bg-swissInk', 'text-white', 'font-bold');
+        btnEn.classList.add('text-swissInk');
+      } else {
+        btnEn.classList.add('bg-swissInk', 'text-white', 'font-bold');
+        btnEn.classList.remove('text-swissInk');
+        btnRo.classList.remove('bg-swissInk', 'text-white', 'font-bold');
+        btnRo.classList.add('text-swissInk');
+      }
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (uiStrings[lang] && uiStrings[lang][key]) {
+          el.textContent = uiStrings[lang][key];
+        }
+      });
+
+      const foundationHidden = document.getElementById('foundation-roles').classList.contains('hidden');
+      document.getElementById('toggle-foundation-text').textContent = foundationHidden
+        ? uiStrings[lang].btn_show_foundation
+        : uiStrings[lang].btn_hide_foundation;
+
+      renderTrajectoryChart(currentClientKey);
+      selectBlueprintNode(currentBpNode);
+      renderAchievements();
+      renderExperienceAndCerts();
+    }
+
+    function copyContactEmail() {
+      const email = "alexandrunicorici@gmail.com";
+      const tempInput = document.createElement("input");
+      tempInput.value = email;
+      document.body.appendChild(tempInput);
+      tempInput.select();
+      try {
+        document.execCommand("copy");
+      } catch (e) {}
+      document.body.removeChild(tempInput);
+
+      const toast = document.getElementById("toast-box");
+      const msg = document.getElementById("toast-message");
+      msg.textContent = currentLang === 'ro'
+        ? "Adresa alexandrunicorici@gmail.com a fost copiată!"
+        : "Copied alexandrunicorici@gmail.com to clipboard!";
+      toast.classList.remove("hidden");
+      setTimeout(() => {
+        toast.classList.add("hidden");
+      }, 3000);
+    }
+
+    // Initialize Application
+    window.addEventListener('DOMContentLoaded', () => {
+      renderTrajectoryChart(currentClientKey);
+      selectBlueprintNode(0);
+      renderAchievements();
+      renderExperienceAndCerts();
+      renderStack();
+    });
+  </script>
+</body>
+</html>
