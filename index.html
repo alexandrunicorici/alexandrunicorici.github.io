@@ -410,7 +410,7 @@
         <div class="w-8 h-8 bg-swissInk text-white flex items-center justify-center font-mono text-xs font-bold tracking-tighter group-hover:bg-swissRed transition-colors">
           AN
         </div>
-        <div class="hidden sm:flex items-baseline gap-2.5">
+        <div class="hidden md:flex items-baseline gap-2.5">
           <span class="text-sm font-extrabold tracking-tight uppercase text-swissInk">Alexandru Nicorici</span>
           <span class="text-[11px] font-mono text-swissMuted">/ PORTOFOLIU &amp; CV</span>
         </div>
@@ -418,35 +418,43 @@
 
       <!-- Swiss Index Navigation -->
       <nav aria-label="Primary Navigation" class="hidden lg:flex items-center divide-x divide-swissRule border-x border-swissRule text-[11px] font-mono uppercase tracking-wider text-swissMuted">
-        <a href="#trajectories" data-nav-target="trajectories" class="nav-desktop-link px-3.5 py-2 hover:bg-swissInk hover:text-white transition-colors" data-i18n="nav_trajectories">01. Rapoarte</a>
-        <a href="#achievements" data-nav-target="achievements" class="nav-desktop-link px-3.5 py-2 hover:bg-swissInk hover:text-white transition-colors" data-i18n="nav_achievements">02. Scenarii &amp; Tracking</a>
-        <a href="#experience" data-nav-target="experience" class="nav-desktop-link px-3.5 py-2 hover:bg-swissInk hover:text-white transition-colors" data-i18n="nav_experience">03. CV &amp; Diplome</a>
-        <a href="#stack" data-nav-target="stack" class="nav-desktop-link px-3.5 py-2 hover:bg-swissInk hover:text-white transition-colors" data-i18n="nav_stack">04. Stack</a>
+        <a href="#trajectories" data-nav-target="trajectories" class="nav-desktop-link px-3 py-2 hover:bg-swissInk hover:text-white transition-colors" data-i18n="nav_trajectories">01. Rapoarte</a>
+        <a href="#achievements" data-nav-target="achievements" class="nav-desktop-link px-3 py-2 hover:bg-swissInk hover:text-white transition-colors" data-i18n="nav_achievements">02. Scenarii &amp; Tracking</a>
+        <a href="#experience" data-nav-target="experience" class="nav-desktop-link px-3 py-2 hover:bg-swissInk hover:text-white transition-colors" data-i18n="nav_experience">03. CV &amp; Diplome</a>
+        <a href="#stack" data-nav-target="stack" class="nav-desktop-link px-3 py-2 hover:bg-swissInk hover:text-white transition-colors" data-i18n="nav_stack">04. Stack</a>
       </nav>
 
-      <!-- Controls: Language Switcher + PDF Export -->
-      <div class="flex items-center gap-2 shrink-0">
+      <!-- Controls: Language Switcher + PDF Export + Red Contact CTA -->
+      <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
         <div id="lang-switcher-group" class="glide-container flex items-center border border-swissInk bg-white font-mono text-xs" role="group" aria-label="Language Switcher">
           <div id="lang-glide-pill" class="glide-indicator top-0 left-0 bg-swissInk"></div>
-          <button type="button" id="btn-lang-ro" onclick="setLanguage('ro')" class="glide-item btn-press px-2.5 py-1 text-white font-bold transition-colors cursor-pointer">
+          <button type="button" id="btn-lang-ro" onclick="setLanguage('ro')" class="glide-item btn-press px-2 py-1 text-white font-bold transition-colors cursor-pointer">
             RO
           </button>
-          <button type="button" id="btn-lang-en" onclick="setLanguage('en')" class="glide-item btn-press px-2.5 py-1 text-swissInk hover:text-swissRed font-medium transition-colors cursor-pointer">
+          <button type="button" id="btn-lang-en" onclick="setLanguage('en')" class="glide-item btn-press px-2 py-1 text-swissInk hover:text-swissRed font-medium transition-colors cursor-pointer">
             EN
           </button>
         </div>
 
-        <button type="button" onclick="window.print()" class="btn-press inline-flex items-center gap-1.5 px-3 py-1.5 bg-swissRed hover:bg-swissRedHover text-white text-xs font-mono font-semibold uppercase tracking-wider cursor-pointer" title="Descarcă CV & Portofoliu în format PDF (optimizat ATS)">
+        <button type="button" onclick="window.print()" class="btn-press inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 bg-white hover:bg-swissInk text-swissInk hover:text-white border border-swissInk text-xs font-mono font-semibold uppercase tracking-wider cursor-pointer" title="Descarcă CV & Portofoliu în format PDF (optimizat ATS)">
           <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/>
           </svg>
-          <span data-i18n="btn_export">Export CV (PDF • ATS)</span>
+          <span class="hidden sm:inline" data-i18n="btn_export">Export CV (PDF • ATS)</span>
+          <span class="sm:hidden">CV PDF</span>
         </button>
+
+        <a id="header-contact-btn" href="mailto:alexandrunicorici@gmail.com?subject=Discu%C8%9Bie%20Performance%20Marketing%20%2F%20Colaborare&body=Salut%20Alexandru%2C%0A%0AAm%20v%C4%83zut%20portofoliul%20t%C4%83u%20%C8%99i%20mi-ar%20pl%C4%83cea%20s%C4%83%20discut%C4%83m%20despre..." class="btn-press inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 bg-swissRed hover:bg-swissRedHover border border-swissRed text-white text-xs font-mono font-bold uppercase tracking-wider" title="Trimite email direct către alexandrunicorici@gmail.com">
+          <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+          </svg>
+          <span data-i18n="btn_header_contact">Contact</span>
+        </a>
       </div>
     </div>
 
     <!-- Mobile / Tablet Compact Anchor Bar -->
-    <nav aria-label="Mobile Navigation" class="lg:hidden border-t border-swissRule bg-swissPaper overflow-x-auto no-scrollbar">
+    <nav id="mobile-nav-scroller" aria-label="Mobile Navigation" class="lg:hidden border-t border-swissRule bg-swissPaper overflow-x-auto no-scrollbar">
       <div class="max-w-6xl mx-auto px-4 flex items-center gap-4 h-9 text-[11px] font-mono uppercase tracking-wider text-swissMuted whitespace-nowrap">
         <a href="#trajectories" data-nav-target="trajectories" class="nav-mobile-link hover:text-swissRed py-1.5" data-i18n="nav_trajectories">01. Rapoarte</a>
         <a href="#achievements" data-nav-target="achievements" class="nav-mobile-link hover:text-swissRed py-1.5" data-i18n="nav_achievements">02. Scenarii &amp; Tracking</a>
@@ -1205,6 +1213,7 @@
         nav_experience: "03. CV & Diplome",
         nav_stack: "04. Stack",
         btn_export: "Export CV (PDF • ATS)",
+        btn_header_contact: "Contact",
         btn_export_footer: "Export CV (PDF • ATS) ↑",
         hero_role: "Specialist Performance Marketing & Paid Media | Google Ads, Meta Ads, TikTok, eMAG Ads & GTM / GA4",
         hero_summary: "Gestionez și optimizez campanii de Google Ads, Meta Ads, TikTok și eMAG Ads pentru magazine online și branduri de e-commerce B2C, punând accent pe tracking curat în GTM și GA4 și pe rezultate măsurabile (vânzări, ROAS și lead-uri). Cu experiență în companii precum Farmec S.A., Banca Transilvania și Yardi, dar și în proiecte de e-commerce și lead generation, mă asigur că datele de conversie sunt corecte, fără evenimente dublate, astfel încât fiecare buget investit să aducă performanță reală.",
@@ -1281,6 +1290,7 @@
         nav_experience: "03. CV & Degrees",
         nav_stack: "04. Stack",
         btn_export: "Export CV (PDF • ATS)",
+        btn_header_contact: "Contact",
         btn_export_footer: "Export CV (PDF • ATS) ↑",
         hero_role: "Performance Marketing & Paid Media Specialist | Google Ads, Meta, TikTok, eMAG Ads & GTM/GA4 Architecture",
         hero_summary: "I manage and optimize paid acquisition budgets for enterprise and B2C e-commerce brands, combining QA rigor and inventory synchronization with clean GTM & GA4 tracking. From corporate environments (Farmec S.A., Banca Transilvania, Yardi) to e-commerce and lead generation projects, I eliminate duplicate events and scale campaigns on clean conversion signals.",
@@ -1595,7 +1605,7 @@
           en: "I clean up duplicate or legacy plugin scripts on the site and ensure every key event (view item, add to cart, begin checkout, purchase) fires once with the exact order value."
         },
         check: {
-          ro: "✓ GA4 DebugView: o singură comandă înregistrată per ID de tranzacție\n✓ Meta Events Manager: verificare potrivire între datele din browser și server",
+          ro: "✓ GA4 DebugView: o singur\u0103 comand\u0103 \u00eenregistrat\u0103 per ID de tranzac\u021bie\n✓ Meta Events Manager: verificare potrivire \u00eentre datele din browser \u0219i server",
           en: "✓ GA4 DebugView: single purchase recorded per transaction ID\n✓ Meta Events Manager: browser and server deduplication verified"
         },
         impact: {
@@ -2342,12 +2352,15 @@
         }
       });
 
+      const mailtoHref = lang === 'ro'
+        ? 'mailto:alexandrunicorici@gmail.com?subject=Discu%C8%9Bie%20Performance%20Marketing%20%2F%20Colaborare&body=Salut%20Alexandru%2C%0A%0AAm%20v%C4%83zut%20portofoliul%20t%C4%83u%20%C8%99i%20mi-ar%20pl%C4%83cea%20s%C4%83%20discut%C4%83m%20despre...'
+        : 'mailto:alexandrunicorici@gmail.com?subject=Performance%20Marketing%20%2F%20Opportunity&body=Hi%20Alexandru%2C%0A%0AI%20reviewed%20your%20portfolio%20and%20would%20love%20to%20connect%20regarding...';
+
       const sendEmailBtn = document.getElementById('btn-send-email');
-      if (sendEmailBtn) {
-        sendEmailBtn.href = lang === 'ro'
-          ? 'mailto:alexandrunicorici@gmail.com?subject=Discu%C8%9Bie%20Performance%20Marketing%20%2F%20Colaborare&body=Salut%20Alexandru%2C%0A%0AAm%20v%C4%83zut%20portofoliul%20t%C4%83u%20%C8%99i%20mi-ar%20pl%C4%83cea%20s%C4%83%20discut%C4%83m%20despre...'
-          : 'mailto:alexandrunicorici@gmail.com?subject=Performance%20Marketing%20%2F%20Opportunity&body=Hi%20Alexandru%2C%0A%0AI%20reviewed%20your%20portfolio%20and%20would%20love%20to%20connect%20regarding...';
-      }
+      if (sendEmailBtn) sendEmailBtn.href = mailtoHref;
+
+      const headerContactBtn = document.getElementById('header-contact-btn');
+      if (headerContactBtn) headerContactBtn.href = mailtoHref;
 
       syncFilterAllCount();
 
@@ -2403,29 +2416,65 @@
     }
 
     function initScrollSpy() {
-      const sections = ['trajectories', 'achievements', 'experience', 'stack']
-        .map(id => document.getElementById(id))
-        .filter(Boolean);
-      if (!('IntersectionObserver' in window) || !sections.length) return;
+      const sectionIds = ['trajectories', 'achievements', 'experience', 'stack'];
+      const sections = sectionIds.map(id => document.getElementById(id)).filter(Boolean);
+      if (!sections.length) return;
+
+      let currentActiveId = '';
+      let ticking = false;
 
       const setActiveNav = (id) => {
+        if (!id || id === currentActiveId) return;
+        currentActiveId = id;
+
         document.querySelectorAll('.nav-desktop-link').forEach(a => {
           a.classList.toggle('nav-link-active', a.getAttribute('data-nav-target') === id);
         });
+
+        let activeMobileLink = null;
         document.querySelectorAll('.nav-mobile-link').forEach(a => {
-          a.classList.toggle('mobile-nav-active', a.getAttribute('data-nav-target') === id);
+          const isMatch = a.getAttribute('data-nav-target') === id;
+          a.classList.toggle('mobile-nav-active', isMatch);
+          if (isMatch) activeMobileLink = a;
         });
+
+        const mobileScroller = document.getElementById('mobile-nav-scroller');
+        if (activeMobileLink && mobileScroller && window.innerWidth < 1024) {
+          const targetLeft = activeMobileLink.offsetLeft - (mobileScroller.clientWidth / 2) + (activeMobileLink.offsetWidth / 2);
+          mobileScroller.scrollTo({ left: Math.max(0, targetLeft), behavior: 'smooth' });
+        }
       };
 
-      const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            setActiveNav(entry.target.id);
-          }
-        });
-      }, { rootMargin: '-25% 0px -60% 0px', threshold: 0.05 });
+      const updateOnScroll = () => {
+        ticking = false;
+        const headerOffset = window.innerWidth < 1024 ? 120 : 96;
+        const nearBottom = (window.innerHeight + window.scrollY) >= (document.documentElement.scrollHeight - 40);
 
-      sections.forEach(sec => observer.observe(sec));
+        if (nearBottom) {
+          setActiveNav(sections[sections.length - 1].id);
+          return;
+        }
+
+        let activeId = sections[0].id;
+        for (const sec of sections) {
+          const top = sec.getBoundingClientRect().top;
+          if (top - headerOffset <= 0) {
+            activeId = sec.id;
+          } else {
+            break;
+          }
+        }
+        setActiveNav(activeId);
+      };
+
+      window.addEventListener('scroll', () => {
+        if (!ticking) {
+          requestAnimationFrame(updateOnScroll);
+          ticking = true;
+        }
+      }, { passive: true });
+
+      updateOnScroll();
     }
 
     // Initialize Application
@@ -2449,3 +2498,4 @@
     });
   </script>
 </body>
+</html>
